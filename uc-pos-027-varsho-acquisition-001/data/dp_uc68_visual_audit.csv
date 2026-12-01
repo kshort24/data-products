@@ -1,0 +1,11 @@
+figure,V1,V2,V3,V4,V5,V6,V7,source
+f1_kpi_table,N-A,N-A,N-A,N-A,N-A,N-A,N-A,season_panel;headlines.career
+f2_cum_woba,PASS,PASS,N-A,N-A,PASS,PASS,PASS,cumulative_by_pa;season_panel;headlines.cum
+f3_cum_ops,PASS,PASS,N-A,N-A,PASS,PASS,PASS,cumulative_by_pa;season_panel;headlines.cum
+f4_cum_barrel,PASS,PASS,N-A,N-A,PASS,PASS,PASS,cumulative_by_pa;season_panel;headlines.cum
+f5_slg_barrel_context,PASS,PASS,N-A,PASS,PASS,PASS,PASS,pool_hitter_seasons_250;season_panel;kp1_ranks
+f6_approach_shift,PASS,PASS,N-A,N-A,PASS,PASS,PASS,as1_calls;approach_by_era;headlines.fs1;headlines.st1
+f7_platoon_context,PASS,PASS,PASS,N-A,PASS,PASS,PASS,pl1_pool_lhb_by_hand;platoon_by_year;platoon_career;headlines.pl1
+f8_hand_group,PASS,PASS,N-A,N-A,PASS,PASS,PASS,hand_group_2025_2026
+f9_pull_air_spray,PASS,PASS,N-A,N-A,PASS,PASS,PASS,spray;field_outline.json;headlines.pull_air_ctx
+f10_swing_path,PASS,PASS,PASS,N-A,PASS,PASS,PASS,bat_tracking;pool_hitter_seasons_250;headlines.bt1

@@ -1,0 +1,64 @@
+family,check,status,detail
+A,pin dp_uc67_kernel.py,PASS,a9c3a3da45cb5f72 vs frozen a9c3a3da45cb5f72
+A,pin dp_uc51_kernel.py,PASS,4845bae228615bf2 vs frozen 4845bae228615bf2
+A,pin dp_uc57_kernel.py,PASS,601e958a9927313c vs frozen 601e958a9927313c
+A,pin mlb_data.py,PASS,7e670f6f34b3ce3f vs frozen 7e670f6f34b3ce3f
+A,kernel imports K67 by module,PASS,no inherited file copied
+B,one batter id,PASS,[662139]
+B,no PITCH_KEY duplicates,PASS,11692 rows
+B,truncated_pa rows = 4,PASS,TP-1 population
+B,regular-season rows,PASS,11365 vs headline 11365
+B,season line 2020,PASS,PA 115 0.188/0.287/0.366 wOBA 0.2873 barrel 0.0441 vs receipt 115 0.188/0.287/0.366 0.2873
+B,xwOBA 2020,PASS,0.2941 vs 0.2941
+B,season line 2021,PASS,PA 315 0.246/0.318/0.437 wOBA 0.3221 barrel 0.0734 vs receipt 315 0.246/0.318/0.437 0.3221
+B,xwOBA 2021,PASS,0.3248 vs 0.3248
+B,season line 2022,PASS,PA 592 0.235/0.302/0.443 wOBA 0.3228 barrel 0.1018 vs receipt 592 0.235/0.302/0.443 0.3228
+B,xwOBA 2022,PASS,0.3032 vs 0.3032
+B,season line 2023,PASS,PA 581 0.220/0.285/0.389 wOBA 0.2926 barrel 0.0732 vs receipt 581 0.220/0.285/0.389 0.2926
+B,xwOBA 2023,PASS,0.3029 vs 0.3029
+B,season line 2024,PASS,PA 513 0.214/0.293/0.407 wOBA 0.3043 barrel 0.0617 vs receipt 513 0.214/0.293/0.407 0.3043
+B,xwOBA 2024,PASS,0.2667 vs 0.2667
+B,season line 2025,PASS,PA 271 0.238/0.284/0.548 wOBA 0.3449 barrel 0.1591 vs receipt 271 0.238/0.284/0.548 0.3449
+B,xwOBA 2025,PASS,0.3270 vs 0.3270
+B,season line 2026,PASS,PA 526 0.221/0.281/0.355 wOBA 0.2807 barrel 0.0688 vs receipt 526 0.221/0.281/0.355 0.2807
+B,xwOBA 2026,PASS,0.2827 vs 0.2827
+B,public 2025 line (CI-3 reference),PASS,271 PA .284 OBP .548 SLG
+B,public 2026 line (CI-4 reference),PASS,526 PA .355 SLG .281 wOBA
+C,pool size 2015-26 >= 250 PA,PASS,104 vs 104
+C,2025 SLG rank,PASS,3
+C,2025 barrel rank,PASS,6
+C,2026 SLG rank,PASS,92
+C,2025 SLG percentile (notebook blank),PASS,98
+C,2025 barrel percentile (notebook blank),PASS,95
+C,vs-LHP xwOBA,PASS,0.2641 vs 0.2641
+C,PL-1 pool n (vs LHP),PASS,43 vs 43
+C,PL-1 pool median,PASS,0.2867
+C,PL-1 verdict,PASS,legA True legB True gap 0.0429 vs median 0.0363
+D,swing rate 2025,PASS,540/990
+D,chase rate 2026,PASS,0.3650
+D,zone rate 2026,PASS,0.4625
+E,AS-1 swing z,PASS,3.011
+E,AS-1 barrel z,PASS,3.645
+E,AS-1 2026 chase z (CHANGED),PASS,5.032
+E,FS-1 verdict,PASS,4/4 -> STRONG
+E,WR-1 2025,PASS,122.0
+E,WR-1 2026,PASS,75.8 vs FG 78
+F,report carries '.548',PASS,recomputed value present in the reader report
+F,report carries '#3 of 105',PASS,recomputed value present in the reader report
+F,report carries '15.9%',PASS,recomputed value present in the reader report
+F,report carries '#6',PASS,recomputed value present in the reader report
+F,report carries '36.5%',PASS,recomputed value present in the reader report
+F,report carries 'PLATOON RISK',PASS,recomputed value present in the reader report
+F,report carries '122 in 2025',PASS,recomputed value present in the reader report
+F,report carries '76 in 2026',PASS,recomputed value present in the reader report
+F,report carries '**98th**',PASS,recomputed value present in the reader report
+F,report carries '95%',PASS,recomputed value present in the reader report
+F,report carries 'STRONG',PASS,recomputed value present in the reader report
+F,report carries 'MIXED',PASS,recomputed value present in the reader report
+F,report carries '.264',PASS,recomputed value present in the reader report
+F,report carries '.287',PASS,recomputed value present in the reader report
+F,no medical inference,PASS,0 unlabelled health lines
+F,no MLB-wide superlative,PASS,ranks are Phillies-frame
+G,CI-3 71 G not computed in,PASS,log games 67
+G,carry-ins labelled in report,PASS,CI-1..CI-6 present
+G,contract value only as a carry-in,PASS,$12M lines labelled
