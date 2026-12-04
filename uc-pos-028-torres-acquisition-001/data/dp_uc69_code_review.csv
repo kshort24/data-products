@@ -1,0 +1,9 @@
+cr,finding,on_this_player,recommendation
+CR-1,nresults counts truncated_pa as a PA (TP-1),+6 PA across 2021/22/24/25; equals the regular-season TP-1 rows exactly (the 7th is a 2024 postseason row),"Point nresults at the governed nresults_unrounded (UC68 E-3, still open)."
+CR-2,legacy OBP denominator (REC-2),"largest OBP gap 0.007 (2018); the client's 2026 OBP is .357, governed .364",Same fix as CR-1. The client's own number understates the very skill the hypothesis is about.
+CR-3,'stand' in the level list,"Torres bats R only, so it is harmless here; for a switch-hitter it would split every season in two",Keep it; label it. The governed panel drops it for a one-sided hitter.
+CR-4,mu_bat_speed = mean of bat_speed over every row,matches BT-1 to the decimal on this file (bat_speed is only populated on swings),"No change to the number. Add the tracked-swing count beside it: 2023 covers 42% of swings, so 2023 is not comparable."
+CR-5,"inds merged in cell 2, its columns never shown",dead merge (no effect on output),Drop it or show it.
+CR-6,pull_air_rate / hr_rate requested in kpis,hr_rate and pull_air_rate are not produced by the merges shown; the selection would KeyError unless an earlier cell defined them,"Governed panel carries both (HR/PA, K56 pull-air)."
+CR-7,career-by-hand (cell 2) pools 2018-26 with no era,"the vs-LHP edge is real in every era, so the pooled cell does not mislead here; vs-RHP moved more",Add era or DET to the level; CR-1 prints both.
+CR-8,chase_rate on all pitches vs typed pitches,largest chase gap 0.000: legacy and governed agree to the third decimal or nearly,No change.

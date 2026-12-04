@@ -1,0 +1,11 @@
+figure,V1,V2,V3,V4,V5,V6,V7,source
+f1_kpi_table,N-A,N-A,N-A,N-A,N-A,N-A,N-A,season_panel;headlines.career
+f2_cum_obp,PASS,PASS,N-A,N-A,PASS,PASS,PASS,cumulative_by_pa;season_panel;kp1_ranks;headlines.cum
+f3_cum_slg,PASS,PASS,N-A,N-A,PASS,PASS,PASS,cumulative_by_pa;season_panel;kp1_ranks;headlines.cum
+f4_obp_slg_context,PASS,PASS,N-A,N-A,PASS,PASS,PASS,pool_hitter_seasons_250;season_panel;kp1_ranks;headlines.os1
+f5_chase_bb_context,PASS,PASS,N-A,N-A,PASS,PASS,PASS,pool_hitter_seasons_250;season_panel;headlines.lc1
+f6_approach_shift,PASS,PASS,N-A,N-A,PASS,PASS,PASS,as1_calls;approach_by_era;approach_det;headlines.ds1
+f7_swing_decisions,PASS,PASS,N-A,N-A,PASS,PASS,PASS,sd1_regions;headlines.sd1
+f8_platoon_context,PASS,PASS,PASS,N-A,PASS,PASS,PASS,cr1_pool_rhb_by_hand;platoon_by_year;platoon_career;platoon_det;headlines.cr1
+f9_bat_speed_contact,PASS,PASS,PASS,N-A,PASS,PASS,PASS,bat_tracking;pool_bat_speed_2024_26;contact_by_year;pool_hitter_seasons_250;headlines.bs1
+f10_velocity,PASS,PASS,N-A,N-A,PASS,PASS,PASS,vs1_fastball_velo;headlines.vs1

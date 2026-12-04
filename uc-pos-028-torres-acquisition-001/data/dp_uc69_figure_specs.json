@@ -1,0 +1,130 @@
+{
+ "f1_kpi_table": {
+  "spec": {
+   "table": true
+  },
+  "source": [
+   "season_panel",
+   "headlines.career"
+  ],
+  "title": "Nine seasons: the eye got sharper in Detroit; the power did not come with it"
+ },
+ "f2_cum_obp": {
+  "spec": {
+   "cumulative": true,
+   "context": true,
+   "time_axis": true
+  },
+  "source": [
+   "cumulative_by_pa",
+   "season_panel",
+   "kp1_ranks",
+   "headlines.cum"
+  ],
+  "title": "Cumulative OBP: both Detroit seasons finished above every Yankee season but 2020"
+ },
+ "f3_cum_slg": {
+  "spec": {
+   "cumulative": true,
+   "context": true,
+   "time_axis": true
+  },
+  "source": [
+   "cumulative_by_pa",
+   "season_panel",
+   "kp1_ranks",
+   "headlines.cum"
+  ],
+  "title": "Cumulative SLG: Detroit finished under his 2022\u201324 slugging both years"
+ },
+ "f4_obp_slg_context": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "pool_hitter_seasons_250",
+   "season_panel",
+   "kp1_ranks",
+   "headlines.os1"
+  ],
+  "title": "High OBP, limited SLG: confirmed. Detroit's line is top-12 on OBP and bottom-20 on SLG among 105 Phillies seasons"
+ },
+ "f5_chase_bb_context": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "pool_hitter_seasons_250",
+   "season_panel",
+   "headlines.lc1"
+  ],
+  "title": "Limited chase: confirmed, and among the best in the pool. Walks rose as the chase fell"
+ },
+ "f6_approach_shift": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "as1_calls",
+   "approach_by_era",
+   "approach_det",
+   "headlines.ds1"
+  ],
+  "title": "DS-1 SELECTIVE: he stopped chasing and kept swinging at strikes. The walks are the eye, not passivity"
+ },
+ "f7_swing_decisions": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "sd1_regions",
+   "headlines.sd1"
+  ],
+  "title": "Swing decisions: same aggression in the heart, far fewer bad swings; the cost is borderline strikes taken"
+ },
+ "f8_platoon_context": {
+  "spec": {
+   "discrete": true,
+   "context": true,
+   "distribution": true
+  },
+  "source": [
+   "cr1_pool_rhb_by_hand",
+   "platoon_by_year",
+   "platoon_career",
+   "platoon_det",
+   "headlines.cr1"
+  ],
+  "title": "CR-1: crushes. Against lefties he has been a top-fifth Phillies right-handed bat, and Detroit made it louder"
+ },
+ "f9_bat_speed_contact": {
+  "spec": {
+   "discrete": true,
+   "context": true,
+   "distribution": true
+  },
+  "source": [
+   "bat_tracking",
+   "pool_bat_speed_2024_26",
+   "contact_by_year",
+   "pool_hitter_seasons_250",
+   "headlines.bs1"
+  ],
+  "title": "Bat speed: the 2026 swing was 1.6 mph slower than 2024 (BS-1 CHANGED), and the top-end contact fell with it"
+ },
+ "f10_velocity": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "vs1_fastball_velo",
+   "headlines.vs1"
+  ],
+  "title": "Velocity: he has handled 95+ in every era; 2026 is the one year the gap opened"
+ }
+}

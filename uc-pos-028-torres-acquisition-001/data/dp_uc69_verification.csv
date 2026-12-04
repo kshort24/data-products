@@ -1,0 +1,72 @@
+family,check,status,detail
+A,pin dp_uc68_kernel.py,PASS,23fc059f5be74655 vs frozen 23fc059f5be74655
+A,pin dp_uc59_kernel.py,PASS,936c82239dadfbbf vs frozen 936c82239dadfbbf
+A,pin dp_uc68_pins.json,PASS,a1ad715aa2392b47 vs frozen a1ad715aa2392b47
+A,kernel imports K68 and K59 by module,PASS,no inherited file copied
+A,pins frozen after the BID,PASS,dp_uc69_pins.json present
+B,one batter id,PASS,[650402]
+B,no PITCH_KEY duplicates,PASS,20260 rows
+B,truncated_pa rows = 7 (6 regular season),PASS,TP-1 population
+B,regular-season rows,PASS,19270 vs headline 19270
+B,season line 2018,PASS,PA 484 0.340/0.480 wOBA 0.3493 chase 0.3023 BB 0.0868
+B,xwOBA 2018,PASS,0.3379 vs 0.3379
+B,season line 2019,PASS,PA 604 0.337/0.535 wOBA 0.3585 chase 0.3115 BB 0.0795
+B,xwOBA 2019,PASS,0.3420 vs 0.3420
+B,season line 2020,PASS,PA 160 0.356/0.368 wOBA 0.3256 chase 0.2033 BB 0.1375
+B,xwOBA 2020,PASS,0.3343 vs 0.3343
+B,season line 2021,PASS,PA 516 0.331/0.366 wOBA 0.3068 chase 0.2261 BB 0.0969
+B,xwOBA 2021,PASS,0.3309 vs 0.3309
+B,season line 2022,PASS,PA 572 0.310/0.451 wOBA 0.3283 chase 0.2781 BB 0.0682
+B,xwOBA 2022,PASS,0.3255 vs 0.3255
+B,season line 2023,PASS,PA 672 0.347/0.453 wOBA 0.3456 chase 0.2588 BB 0.0997
+B,xwOBA 2023,PASS,0.3630 vs 0.3630
+B,season line 2024,PASS,PA 665 0.331/0.378 wOBA 0.3132 chase 0.2141 BB 0.0977
+B,xwOBA 2024,PASS,0.3146 vs 0.3146
+B,season line 2025,PASS,PA 628 0.358/0.387 wOBA 0.3315 chase 0.1710 BB 0.1354
+B,xwOBA 2025,PASS,0.3645 vs 0.3645
+B,season line 2026,PASS,PA 420 0.364/0.363 wOBA 0.3279 chase 0.1890 BB 0.1357
+B,xwOBA 2026,PASS,0.3251 vs 0.3251
+B,public 2026 line (CI-2 reference),PASS,"420 PA, OPS 0.727"
+C,pool size 2015-26 >= 250 PA,PASS,104 vs 104
+C,DET OBP rank / pct,PASS,"#12 89th, OBP 0.3607"
+C,DET SLG rank / pct,PASS,"#86 18th, SLG 0.3775"
+C,DET chase rank / pct,PASS,"#2 99th, chase 0.1783"
+C,CR-1 pool n (vs LHP),PASS,93 vs 93
+C,CR-1 pool median,PASS,0.3319
+C,career xwOBA vs LHP,PASS,0.3698
+C,CR-1 verdict,PASS,legA True legB True gap 0.0419 vs median 0.0289 -> CRUSHES
+D,located share,PASS,0.9964
+D,heart swing counts DET / base,PASS,0.7498 / 0.7530
+D,SD-1 waste take value DET,PASS,+5.667 runs/100
+D,bat speed 2026 mean,PASS,66.724 on 743 swings
+E,AS-1 chase z,PASS,-6.363 CHANGED
+E,AS-1 BB% z,PASS,3.883 CHANGED
+E,DS-1 verdict,PASS,"L0 True legs [True, np.True_, True] -> SELECTIVE"
+E,OS-1 verdict,PASS,CONFIRMED
+E,LC-1 verdict,PASS,99th -> CONFIRMED
+E,BS-1 2026 vs 2024 Welch,PASS,z -5.366 CHANGED
+E,HP grades follow the rules,PASS,HP-01/03/04
+F,report carries '.361',PASS,recomputed value present in the reader report
+F,report carries '#12 of 105',PASS,recomputed value present in the reader report
+F,report carries '.378',PASS,recomputed value present in the reader report
+F,report carries '17.8%',PASS,recomputed value present in the reader report
+F,report carries '#2 of 105',PASS,recomputed value present in the reader report
+F,report carries 'CRUSHES',PASS,recomputed value present in the reader report
+F,report carries 'SELECTIVE',PASS,recomputed value present in the reader report
+F,report carries 'OS-1 CONFIRMED',PASS,recomputed value present in the reader report
+F,report carries 'LC-1 CONFIRMED',PASS,recomputed value present in the reader report
+F,report carries '75.0%',PASS,recomputed value present in the reader report
+F,report carries '66.7 mph',PASS,recomputed value present in the reader report
+F,report carries '.370',PASS,recomputed value present in the reader report
+F,report carries '.332',PASS,recomputed value present in the reader report
+F,report carries 'NOT CONFIRMED',PASS,recomputed value present in the reader report
+F,dashboard carries '.361',PASS,same narrative module
+F,dashboard carries 'CRUSHES',PASS,same narrative module
+F,dashboard carries 'SELECTIVE',PASS,same narrative module
+F,dashboard carries '66.7',PASS,same narrative module
+F,no medical inference,PASS,0 unlabelled health lines
+F,no MLB-wide superlative,PASS,ranks are Phillies-frame
+F,plotly from the pinned CDN,PASS,never inlined
+G,carry-ins labelled in report,PASS,CI-1..CI-6 present
+G,contract value only as a carry-in,PASS,$12M lines labelled
+G,CI-3 chase number not used as the LC-1 value,PASS,LC-1 uses the governed DET value 0.1783
