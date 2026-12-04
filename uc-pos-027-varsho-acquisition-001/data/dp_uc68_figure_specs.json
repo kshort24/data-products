@@ -1,0 +1,126 @@
+{
+ "f1_kpi_table": {
+  "spec": {
+   "table": true
+  },
+  "source": [
+   "season_panel",
+   "headlines.career"
+  ],
+  "title": "Seven seasons: one loud one, and an on-base line that never moved"
+ },
+ "f2_cum_woba": {
+  "spec": {
+   "cumulative": true,
+   "context": true,
+   "time_axis": true
+  },
+  "source": [
+   "cumulative_by_pa",
+   "season_panel",
+   "headlines.cum"
+  ],
+  "title": "Cumulative wOBA: from PA 117 on, 2025 sustained .345; 2026 drifted below his norm"
+ },
+ "f3_cum_ops": {
+  "spec": {
+   "cumulative": true,
+   "context": true,
+   "time_axis": true
+  },
+  "source": [
+   "cumulative_by_pa",
+   "season_panel",
+   "headlines.cum"
+  ],
+  "title": "Cumulative OPS: the same story, louder, because SLG carries it"
+ },
+ "f4_cum_barrel": {
+  "spec": {
+   "cumulative": true,
+   "context": true,
+   "time_axis": true
+  },
+  "source": [
+   "cumulative_by_pa",
+   "season_panel",
+   "headlines.cum"
+  ],
+  "title": "Cumulative barrel rate: the cleanest picture of 2025, and of 2026 falling back to his norm"
+ },
+ "f5_slg_barrel_context": {
+  "spec": {
+   "discrete": true,
+   "context": true,
+   "trendline": true
+  },
+  "source": [
+   "pool_hitter_seasons_250",
+   "season_panel",
+   "kp1_ranks"
+  ],
+  "title": "Barrel rate explains half of slugging (R\u00b2 = 0.52); Varsho's 2025 beat the line, his 2026 fell well below it"
+ },
+ "f6_approach_shift": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "as1_calls",
+   "approach_by_era",
+   "headlines.fs1",
+   "headlines.st1"
+  ],
+  "title": "2025: he swung more, missed more, and barreled almost twice as often. 2026 kept the swing and lost the damage"
+ },
+ "f7_platoon_context": {
+  "spec": {
+   "discrete": true,
+   "context": true,
+   "distribution": true
+  },
+  "source": [
+   "pl1_pool_lhb_by_hand",
+   "platoon_by_year",
+   "platoon_career",
+   "headlines.pl1"
+  ],
+  "title": "PL-1: platoon risk. Against lefties he is a below-median Phillies left-handed bat"
+ },
+ "f8_hand_group": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "hand_group_2025_2026"
+  ],
+  "title": "By hand and pitch group: the 2025 damage came off righties, and the offspeed cell was the loudest"
+ },
+ "f9_pull_air_spray": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "spray",
+   "field_outline.json",
+   "headlines.pull_air_ctx"
+  ],
+  "title": "Pull-side air: 2025 was the most of any season, 2026 the least since 2021"
+ },
+ "f10_swing_path": {
+  "spec": {
+   "discrete": true,
+   "context": true,
+   "distribution": true
+  },
+  "source": [
+   "bat_tracking",
+   "pool_hitter_seasons_250",
+   "headlines.bt1"
+  ],
+  "title": "The 2025 swing was his fastest; by 2026 the speed and the attack angle had both come down"
+ }
+}

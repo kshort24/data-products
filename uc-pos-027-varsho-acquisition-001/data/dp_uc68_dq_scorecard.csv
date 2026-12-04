@@ -1,0 +1,21 @@
+rule,status,detail
+LIN-1,PASS,28 files pinned (K67 chain + K51 IX-1 + K57 + mlb_data)
+EN-1,PASS,entity lock: batter == 662139 only
+EN-2,PASS,no PITCH_KEY duplicates in the subject frame
+GT-1,PASS,rates on regular season only; 327 postseason pitches in their own ledger
+TP-1,PASS,"truncated_pa rows set non-terminal: {2022: 1, 2023: 2, 2026: 1}"
+AN-1,PASS,last regular-season game 2026-09-19 <= anchor 2026-10-01
+REC-1,PASS,2025 governed 271 PA 0.238/0.284/0.548 vs CI-3 271 PA .238/.284/.548
+REC-2,PASS,2026 governed 526 PA 0.221/0.281/0.355 vs CI-4 526 PA .221/.281/.355
+REC-3,PASS,2026 house wOBA 0.2807 vs FanGraphs .281 (CI-4)
+REC-4,PASS,2025 barrel 0.1591 vs RotoWire 15.9% (CI-3)
+WR1-1,PASS,WR-1 2026 75.8 vs FanGraphs 78 (park-unadjusted; band ±10)
+WR1-2,PASS,WR-1 career 94.9 vs FanGraphs 95
+CM-1,PASS,"cumulative endpoints (PA, wOBA, OBP, SLG, OPS, barrel) equal the season panel for all 7 seasons"
+CDE-1,PASS,launch_speed on 99.6% of BIP
+CDE-2,PASS,pitch_type on 99.67% of pitches
+CDE-3,PASS,zone on 100.00% of typed pitches
+CDE-4,PASS,hit coordinates on 99.9% of BIP
+CDE-5,PASS,"bat_speed coverage by year: {2020: 0.0, 2021: 0.0, 2022: 0.0, 2023: 0.178, 2024: 0.444, 2025: 0.509, 2026: 0.502}"
+POOL-1,PASS,"pool: 104 batter-seasons >= 250 PA, one row each"
+POOL-2,PASS,subject never in the Phillies pool (inserted for ranks only)

@@ -1,0 +1,2614 @@
+{
+ "meta": {
+  "subject": "Daulton Varsho",
+  "mlbam": 662139,
+  "bats": "L",
+  "pitches_r": 11365,
+  "pitches_post": 327,
+  "last_game": "2026-09-19",
+  "first_game": "2020-07-30",
+  "tp1_rows": {
+   "2022": 1,
+   "2023": 2,
+   "2026": 1
+  },
+  "game_types": {
+   "2020_R": 450,
+   "2021_R": 1228,
+   "2022_R": 2321,
+   "2023_F": 19,
+   "2023_R": 2315,
+   "2024_R": 2054,
+   "2025_D": 52,
+   "2025_L": 115,
+   "2025_R": 990,
+   "2025_W": 141,
+   "2026_R": 2007
+  },
+  "dh_method": {
+   "2022-04-19": "game_pk_fallback",
+   "2023-07-06": "game_pk_fallback",
+   "2024-07-29": "game_pk_fallback"
+  },
+  "pool_rows": 271262,
+  "pool_years": [
+   2015,
+   2026
+  ]
+ },
+ "season": {
+  "2020": {
+   "game_year": 2020,
+   "plate_apps": 115,
+   "games_pa": 32,
+   "ba": 0.188119,
+   "obp": 0.286957,
+   "slg": 0.366337,
+   "ops": 0.653293,
+   "hrs": 3,
+   "runs_created": 12,
+   "rc_per_pa": 0.104348,
+   "wrc_plus_wr1": 77.891763,
+   "woba": 0.287252,
+   "xwoba": 0.294113,
+   "krate": 0.286957,
+   "bbrate": 0.104348,
+   "hard_hit_rate": 0.382353,
+   "barrel_rate": 0.044118,
+   "max_ev": 109.5,
+   "ev_p90": 103.01,
+   "bips": 68,
+   "barrels": 3,
+   "hard_hits": 26,
+   "wraa": -3.178059,
+   "lg_woba": 0.32,
+   "woba_scale": 1.185,
+   "lg_r_pa": 0.125,
+   "team": "AZ"
+  },
+  "2021": {
+   "game_year": 2021,
+   "plate_apps": 315,
+   "games_pa": 92,
+   "ba": 0.246479,
+   "obp": 0.318471,
+   "slg": 0.43662,
+   "ops": 0.755091,
+   "hrs": 11,
+   "runs_created": 41,
+   "rc_per_pa": 0.130159,
+   "wrc_plus_wr1": 105.532369,
+   "woba": 0.322093,
+   "xwoba": 0.324799,
+   "krate": 0.212698,
+   "bbrate": 0.095238,
+   "hard_hit_rate": 0.399083,
+   "barrel_rate": 0.073394,
+   "max_ev": 110.9,
+   "ev_p90": 104.46,
+   "bips": 218,
+   "barrels": 16,
+   "hard_hits": 87,
+   "wraa": 2.108663,
+   "lg_woba": 0.314,
+   "woba_scale": 1.209,
+   "lg_r_pa": 0.121,
+   "team": "AZ"
+  },
+  "2022": {
+   "game_year": 2022,
+   "plate_apps": 592,
+   "games_pa": 149,
+   "ba": 0.235405,
+   "obp": 0.302207,
+   "slg": 0.442561,
+   "ops": 0.744768,
+   "hrs": 27,
+   "runs_created": 79,
+   "rc_per_pa": 0.133446,
+   "wrc_plus_wr1": 108.921557,
+   "woba": 0.322805,
+   "xwoba": 0.303177,
+   "krate": 0.244932,
+   "bbrate": 0.077703,
+   "hard_hit_rate": 0.356234,
+   "barrel_rate": 0.101781,
+   "max_ev": 110.3,
+   "ev_p90": 104.13,
+   "bips": 393,
+   "barrels": 40,
+   "hard_hits": 140,
+   "wraa": 6.02098,
+   "lg_woba": 0.31,
+   "woba_scale": 1.259,
+   "lg_r_pa": 0.114,
+   "team": "AZ"
+  },
+  "2023": {
+   "game_year": 2023,
+   "plate_apps": 581,
+   "games_pa": 152,
+   "ba": 0.220114,
+   "obp": 0.284974,
+   "slg": 0.388994,
+   "ops": 0.673968,
+   "hrs": 20,
+   "runs_created": 65,
+   "rc_per_pa": 0.111876,
+   "wrc_plus_wr1": 82.728608,
+   "woba": 0.29263,
+   "xwoba": 0.302946,
+   "krate": 0.232358,
+   "bbrate": 0.077453,
+   "hard_hit_rate": 0.361111,
+   "barrel_rate": 0.073232,
+   "max_ev": 112.5,
+   "ev_p90": 106.2,
+   "bips": 396,
+   "barrels": 29,
+   "hard_hits": 143,
+   "wraa": -12.242308,
+   "lg_woba": 0.318,
+   "woba_scale": 1.204,
+   "lg_r_pa": 0.122,
+   "team": "TOR"
+  },
+  "2024": {
+   "game_year": 2024,
+   "plate_apps": 513,
+   "games_pa": 131,
+   "ba": 0.213508,
+   "obp": 0.292969,
+   "slg": 0.407407,
+   "ops": 0.700376,
+   "hrs": 18,
+   "runs_created": 59,
+   "rc_per_pa": 0.11501,
+   "wrc_plus_wr1": 96.068976,
+   "woba": 0.304288,
+   "xwoba": 0.266728,
+   "krate": 0.267057,
+   "bbrate": 0.093567,
+   "hard_hit_rate": 0.339506,
+   "barrel_rate": 0.061728,
+   "max_ev": 110.2,
+   "ev_p90": 103.27,
+   "bips": 324,
+   "barrels": 20,
+   "hard_hits": 110,
+   "wraa": -2.35944,
+   "lg_woba": 0.31,
+   "woba_scale": 1.242,
+   "lg_r_pa": 0.117,
+   "team": "TOR"
+  },
+  "2025": {
+   "game_year": 2025,
+   "plate_apps": 271,
+   "games_pa": 67,
+   "ba": 0.237903,
+   "obp": 0.284133,
+   "slg": 0.548387,
+   "ops": 0.83252,
+   "hrs": 20,
+   "runs_created": 56,
+   "rc_per_pa": 0.206642,
+   "wrc_plus_wr1": 121.960933,
+   "woba": 0.344926,
+   "xwoba": 0.327038,
+   "krate": 0.284133,
+   "bbrate": 0.062731,
+   "hard_hit_rate": 0.403409,
+   "barrel_rate": 0.159091,
+   "max_ev": 113.9,
+   "ev_p90": 107.05,
+   "bips": 176,
+   "barrels": 28,
+   "hard_hits": 71,
+   "wraa": 7.022667,
+   "lg_woba": 0.313,
+   "woba_scale": 1.232,
+   "lg_r_pa": 0.118,
+   "team": "TOR"
+  },
+  "2026": {
+   "game_year": 2026,
+   "plate_apps": 526,
+   "games_pa": 133,
+   "ba": 0.221074,
+   "obp": 0.281369,
+   "slg": 0.355372,
+   "ops": 0.636741,
+   "hrs": 12,
+   "runs_created": 44,
+   "rc_per_pa": 0.08365,
+   "wrc_plus_wr1": 75.817793,
+   "woba": 0.280674,
+   "xwoba": 0.282727,
+   "krate": 0.203422,
+   "bbrate": 0.074144,
+   "hard_hit_rate": 0.365079,
+   "barrel_rate": 0.068783,
+   "max_ev": 110.4,
+   "ev_p90": 103.5,
+   "bips": 378,
+   "barrels": 26,
+   "hard_hits": 138,
+   "wraa": -15.009412,
+   "lg_woba": 0.316,
+   "woba_scale": 1.238,
+   "lg_r_pa": 0.118,
+   "team": "TOR/HOU"
+  }
+ },
+ "career": {
+  "plate_apps": 2913,
+  "ba": 0.225513,
+  "obp": 0.292842,
+  "slg": 0.416097,
+  "woba": 0.306473,
+  "xwoba": 0.297201,
+  "hrs": 111,
+  "wrc_plus_wr1": 94.88677,
+  "max_obp": 0.318471,
+  "max_obp_year": 2021,
+  "seasons_obp_ge_300": [
+   2021,
+   2022
+  ]
+ },
+ "team_2026": {
+  "HOU": {
+   "pa": 161,
+   "woba": 0.236677,
+   "xwoba": 0.261534,
+   "slg": 0.311258
+  },
+  "TOR": {
+   "pa": 365,
+   "woba": 0.300187,
+   "xwoba": 0.292127,
+   "slg": 0.375375
+  }
+ },
+ "cum": {
+  "prior_woba_pooled": 0.307962,
+  "prior_ops_pooled": 0.711124,
+  "prior_barrel_pooled": 0.077198,
+  "woba_rank_2025": 1,
+  "woba_rank_2026": 7,
+  "ops_rank_2025": 1,
+  "ops_rank_2026": 7
+ },
+ "kp1": {
+  "2015-26|2020|slg": {
+   "rank": 89,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 15,
+   "value": 0.366337,
+   "median": 0.423374,
+   "eligible": false
+  },
+  "2015-26|2020|barrel_rate": {
+   "rank": 83,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 20,
+   "value": 0.044118,
+   "median": 0.069184,
+   "eligible": false
+  },
+  "2015-26|2020|woba": {
+   "rank": 91,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 13,
+   "value": 0.287252,
+   "median": 0.321773,
+   "eligible": false
+  },
+  "2015-26|2020|xwoba": {
+   "rank": 85,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 19,
+   "value": 0.294113,
+   "median": 0.320069,
+   "eligible": false
+  },
+  "2015-26|2020|pull_air_rate": {
+   "rank": 12,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 87,
+   "value": 0.25,
+   "median": 0.185209,
+   "eligible": false
+  },
+  "2015-26|2020|hard_hit_rate": {
+   "rank": 64,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 39,
+   "value": 0.382353,
+   "median": 0.40107,
+   "eligible": false
+  },
+  "2015-26|2020|obp": {
+   "rank": 91,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 13,
+   "value": 0.286957,
+   "median": 0.317593,
+   "eligible": false
+  },
+  "2015-26|2020|krate": {
+   "rank": 93,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 11,
+   "value": 0.286957,
+   "median": 0.216923,
+   "eligible": false
+  },
+  "2015-26|2020|bbrate": {
+   "rank": 25,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 76,
+   "value": 0.104348,
+   "median": 0.066673,
+   "eligible": false
+  },
+  "2015-26|2021|slg": {
+   "rank": 44,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 58,
+   "value": 0.43662,
+   "median": 0.423374,
+   "eligible": true
+  },
+  "2015-26|2021|barrel_rate": {
+   "rank": 48,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 54,
+   "value": 0.073394,
+   "median": 0.069184,
+   "eligible": true
+  },
+  "2015-26|2021|woba": {
+   "rank": 53,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 50,
+   "value": 0.322093,
+   "median": 0.321773,
+   "eligible": true
+  },
+  "2015-26|2021|xwoba": {
+   "rank": 45,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 57,
+   "value": 0.324799,
+   "median": 0.320069,
+   "eligible": true
+  },
+  "2015-26|2021|pull_air_rate": {
+   "rank": 49,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 53,
+   "value": 0.188073,
+   "median": 0.185209,
+   "eligible": true
+  },
+  "2015-26|2021|hard_hit_rate": {
+   "rank": 55,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 48,
+   "value": 0.399083,
+   "median": 0.40107,
+   "eligible": true
+  },
+  "2015-26|2021|obp": {
+   "rank": 52,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 50,
+   "value": 0.318471,
+   "median": 0.317593,
+   "eligible": true
+  },
+  "2015-26|2021|krate": {
+   "rank": 48,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 54,
+   "value": 0.212698,
+   "median": 0.216923,
+   "eligible": true
+  },
+  "2015-26|2021|bbrate": {
+   "rank": 29,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 73,
+   "value": 0.095238,
+   "median": 0.066673,
+   "eligible": true
+  },
+  "2015-26|2022|slg": {
+   "rank": 42,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 60,
+   "value": 0.442561,
+   "median": 0.423374,
+   "eligible": true
+  },
+  "2015-26|2022|barrel_rate": {
+   "rank": 27,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 75,
+   "value": 0.101781,
+   "median": 0.069184,
+   "eligible": true
+  },
+  "2015-26|2022|woba": {
+   "rank": 51,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 51,
+   "value": 0.322805,
+   "median": 0.321773,
+   "eligible": true
+  },
+  "2015-26|2022|xwoba": {
+   "rank": 74,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 29,
+   "value": 0.303177,
+   "median": 0.320069,
+   "eligible": true
+  },
+  "2015-26|2022|pull_air_rate": {
+   "rank": 7,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 94,
+   "value": 0.293367,
+   "median": 0.185209,
+   "eligible": true
+  },
+  "2015-26|2022|hard_hit_rate": {
+   "rank": 72,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 31,
+   "value": 0.356234,
+   "median": 0.40107,
+   "eligible": true
+  },
+  "2015-26|2022|obp": {
+   "rank": 76,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 27,
+   "value": 0.302207,
+   "median": 0.317593,
+   "eligible": true
+  },
+  "2015-26|2022|krate": {
+   "rank": 75,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 28,
+   "value": 0.244932,
+   "median": 0.216923,
+   "eligible": true
+  },
+  "2015-26|2022|bbrate": {
+   "rank": 42,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 60,
+   "value": 0.077703,
+   "median": 0.066673,
+   "eligible": true
+  },
+  "2015-26|2023|slg": {
+   "rank": 80,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 24,
+   "value": 0.388994,
+   "median": 0.423374,
+   "eligible": true
+  },
+  "2015-26|2023|barrel_rate": {
+   "rank": 48,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 54,
+   "value": 0.073232,
+   "median": 0.069184,
+   "eligible": true
+  },
+  "2015-26|2023|woba": {
+   "rank": 87,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 17,
+   "value": 0.29263,
+   "median": 0.321773,
+   "eligible": true
+  },
+  "2015-26|2023|xwoba": {
+   "rank": 75,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 28,
+   "value": 0.302946,
+   "median": 0.320069,
+   "eligible": true
+  },
+  "2015-26|2023|pull_air_rate": {
+   "rank": 7,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 94,
+   "value": 0.285354,
+   "median": 0.185209,
+   "eligible": true
+  },
+  "2015-26|2023|hard_hit_rate": {
+   "rank": 72,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 31,
+   "value": 0.361111,
+   "median": 0.40107,
+   "eligible": true
+  },
+  "2015-26|2023|obp": {
+   "rank": 92,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 12,
+   "value": 0.284974,
+   "median": 0.317593,
+   "eligible": true
+  },
+  "2015-26|2023|krate": {
+   "rank": 65,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 38,
+   "value": 0.232358,
+   "median": 0.216923,
+   "eligible": true
+  },
+  "2015-26|2023|bbrate": {
+   "rank": 43,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 59,
+   "value": 0.077453,
+   "median": 0.066673,
+   "eligible": true
+  },
+  "2015-26|2024|slg": {
+   "rank": 70,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 33,
+   "value": 0.407407,
+   "median": 0.423374,
+   "eligible": true
+  },
+  "2015-26|2024|barrel_rate": {
+   "rank": 65,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 38,
+   "value": 0.061728,
+   "median": 0.069184,
+   "eligible": true
+  },
+  "2015-26|2024|woba": {
+   "rank": 78,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 25,
+   "value": 0.304288,
+   "median": 0.321773,
+   "eligible": true
+  },
+  "2015-26|2024|xwoba": {
+   "rank": 100,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 4,
+   "value": 0.266728,
+   "median": 0.320069,
+   "eligible": true
+  },
+  "2015-26|2024|pull_air_rate": {
+   "rank": 4,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 97,
+   "value": 0.311728,
+   "median": 0.185209,
+   "eligible": true
+  },
+  "2015-26|2024|hard_hit_rate": {
+   "rank": 78,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 25,
+   "value": 0.339506,
+   "median": 0.40107,
+   "eligible": true
+  },
+  "2015-26|2024|obp": {
+   "rank": 86,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 18,
+   "value": 0.292969,
+   "median": 0.317593,
+   "eligible": true
+  },
+  "2015-26|2024|krate": {
+   "rank": 87,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 17,
+   "value": 0.267057,
+   "median": 0.216923,
+   "eligible": true
+  },
+  "2015-26|2024|bbrate": {
+   "rank": 31,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 71,
+   "value": 0.093567,
+   "median": 0.066673,
+   "eligible": true
+  },
+  "2015-26|2025|slg": {
+   "rank": 3,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 98,
+   "value": 0.548387,
+   "median": 0.423374,
+   "eligible": true
+  },
+  "2015-26|2025|barrel_rate": {
+   "rank": 6,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 95,
+   "value": 0.159091,
+   "median": 0.069184,
+   "eligible": true
+  },
+  "2015-26|2025|woba": {
+   "rank": 26,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 75,
+   "value": 0.344926,
+   "median": 0.321773,
+   "eligible": true
+  },
+  "2015-26|2025|xwoba": {
+   "rank": 43,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 59,
+   "value": 0.327038,
+   "median": 0.320069,
+   "eligible": true
+  },
+  "2015-26|2025|pull_air_rate": {
+   "rank": 2,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 99,
+   "value": 0.32,
+   "median": 0.185209,
+   "eligible": true
+  },
+  "2015-26|2025|hard_hit_rate": {
+   "rank": 52,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 50,
+   "value": 0.403409,
+   "median": 0.40107,
+   "eligible": true
+  },
+  "2015-26|2025|obp": {
+   "rank": 92,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 12,
+   "value": 0.284133,
+   "median": 0.317593,
+   "eligible": true
+  },
+  "2015-26|2025|krate": {
+   "rank": 92,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 12,
+   "value": 0.284133,
+   "median": 0.216923,
+   "eligible": true
+  },
+  "2015-26|2025|bbrate": {
+   "rank": 63,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 40,
+   "value": 0.062731,
+   "median": 0.066673,
+   "eligible": true
+  },
+  "2015-26|2026|slg": {
+   "rank": 92,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 12,
+   "value": 0.355372,
+   "median": 0.423374,
+   "eligible": true
+  },
+  "2015-26|2026|barrel_rate": {
+   "rank": 54,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 49,
+   "value": 0.068783,
+   "median": 0.069184,
+   "eligible": true
+  },
+  "2015-26|2026|woba": {
+   "rank": 97,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 7,
+   "value": 0.280674,
+   "median": 0.321773,
+   "eligible": true
+  },
+  "2015-26|2026|xwoba": {
+   "rank": 97,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 7,
+   "value": 0.282727,
+   "median": 0.320069,
+   "eligible": true
+  },
+  "2015-26|2026|pull_air_rate": {
+   "rank": 22,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 79,
+   "value": 0.224868,
+   "median": 0.185209,
+   "eligible": true
+  },
+  "2015-26|2026|hard_hit_rate": {
+   "rank": 71,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 32,
+   "value": 0.365079,
+   "median": 0.40107,
+   "eligible": true
+  },
+  "2015-26|2026|obp": {
+   "rank": 96,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 8,
+   "value": 0.281369,
+   "median": 0.317593,
+   "eligible": true
+  },
+  "2015-26|2026|krate": {
+   "rank": 39,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 63,
+   "value": 0.203422,
+   "median": 0.216923,
+   "eligible": true
+  },
+  "2015-26|2026|bbrate": {
+   "rank": 47,
+   "n_with": 105,
+   "n_pool": 104,
+   "pct": 55,
+   "value": 0.074144,
+   "median": 0.066673,
+   "eligible": true
+  },
+  "2020-26|2020|slg": {
+   "rank": 50,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 15,
+   "value": 0.366337,
+   "median": 0.430176,
+   "eligible": false
+  },
+  "2020-26|2020|barrel_rate": {
+   "rank": 52,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 10,
+   "value": 0.044118,
+   "median": 0.080255,
+   "eligible": false
+  },
+  "2020-26|2020|woba": {
+   "rank": 52,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 12,
+   "value": 0.287252,
+   "median": 0.325627,
+   "eligible": false
+  },
+  "2020-26|2020|xwoba": {
+   "rank": 51,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 13,
+   "value": 0.294113,
+   "median": 0.32688,
+   "eligible": false
+  },
+  "2020-26|2020|pull_air_rate": {
+   "rank": 8,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 86,
+   "value": 0.25,
+   "median": 0.184363,
+   "eligible": false
+  },
+  "2020-26|2020|hard_hit_rate": {
+   "rank": 44,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 25,
+   "value": 0.382353,
+   "median": 0.430904,
+   "eligible": false
+  },
+  "2020-26|2020|obp": {
+   "rank": 53,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 10,
+   "value": 0.286957,
+   "median": 0.320104,
+   "eligible": false
+  },
+  "2020-26|2020|krate": {
+   "rank": 52,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 12,
+   "value": 0.286957,
+   "median": 0.21528,
+   "eligible": false
+  },
+  "2020-26|2020|bbrate": {
+   "rank": 17,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 72,
+   "value": 0.104348,
+   "median": 0.069936,
+   "eligible": false
+  },
+  "2020-26|2021|slg": {
+   "rank": 28,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 53,
+   "value": 0.43662,
+   "median": 0.430176,
+   "eligible": true
+  },
+  "2020-26|2021|barrel_rate": {
+   "rank": 32,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 46,
+   "value": 0.073394,
+   "median": 0.080255,
+   "eligible": true
+  },
+  "2020-26|2021|woba": {
+   "rank": 34,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 43,
+   "value": 0.322093,
+   "median": 0.325627,
+   "eligible": true
+  },
+  "2020-26|2021|xwoba": {
+   "rank": 31,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 48,
+   "value": 0.324799,
+   "median": 0.32688,
+   "eligible": true
+  },
+  "2020-26|2021|pull_air_rate": {
+   "rank": 26,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 56,
+   "value": 0.188073,
+   "median": 0.184363,
+   "eligible": true
+  },
+  "2020-26|2021|hard_hit_rate": {
+   "rank": 40,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 32,
+   "value": 0.399083,
+   "median": 0.430904,
+   "eligible": true
+  },
+  "2020-26|2021|obp": {
+   "rank": 31,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 48,
+   "value": 0.318471,
+   "median": 0.320104,
+   "eligible": true
+  },
+  "2020-26|2021|krate": {
+   "rank": 27,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 55,
+   "value": 0.212698,
+   "median": 0.21528,
+   "eligible": true
+  },
+  "2020-26|2021|bbrate": {
+   "rank": 19,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 68,
+   "value": 0.095238,
+   "median": 0.069936,
+   "eligible": true
+  },
+  "2020-26|2022|slg": {
+   "rank": 26,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 56,
+   "value": 0.442561,
+   "median": 0.430176,
+   "eligible": true
+  },
+  "2020-26|2022|barrel_rate": {
+   "rank": 20,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 67,
+   "value": 0.101781,
+   "median": 0.080255,
+   "eligible": true
+  },
+  "2020-26|2022|woba": {
+   "rank": 32,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 46,
+   "value": 0.322805,
+   "median": 0.325627,
+   "eligible": true
+  },
+  "2020-26|2022|xwoba": {
+   "rank": 45,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 24,
+   "value": 0.303177,
+   "median": 0.32688,
+   "eligible": true
+  },
+  "2020-26|2022|pull_air_rate": {
+   "rank": 5,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 93,
+   "value": 0.293367,
+   "median": 0.184363,
+   "eligible": true
+  },
+  "2020-26|2022|hard_hit_rate": {
+   "rank": 49,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 17,
+   "value": 0.356234,
+   "median": 0.430904,
+   "eligible": true
+  },
+  "2020-26|2022|obp": {
+   "rank": 47,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 20,
+   "value": 0.302207,
+   "median": 0.320104,
+   "eligible": true
+  },
+  "2020-26|2022|krate": {
+   "rank": 42,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 29,
+   "value": 0.244932,
+   "median": 0.21528,
+   "eligible": true
+  },
+  "2020-26|2022|bbrate": {
+   "rank": 26,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 56,
+   "value": 0.077703,
+   "median": 0.069936,
+   "eligible": true
+  },
+  "2020-26|2023|slg": {
+   "rank": 45,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 24,
+   "value": 0.388994,
+   "median": 0.430176,
+   "eligible": true
+  },
+  "2020-26|2023|barrel_rate": {
+   "rank": 32,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 46,
+   "value": 0.073232,
+   "median": 0.080255,
+   "eligible": true
+  },
+  "2020-26|2023|woba": {
+   "rank": 51,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 13,
+   "value": 0.29263,
+   "median": 0.325627,
+   "eligible": true
+  },
+  "2020-26|2023|xwoba": {
+   "rank": 46,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 22,
+   "value": 0.302946,
+   "median": 0.32688,
+   "eligible": true
+  },
+  "2020-26|2023|pull_air_rate": {
+   "rank": 5,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 93,
+   "value": 0.285354,
+   "median": 0.184363,
+   "eligible": true
+  },
+  "2020-26|2023|hard_hit_rate": {
+   "rank": 49,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 17,
+   "value": 0.361111,
+   "median": 0.430904,
+   "eligible": true
+  },
+  "2020-26|2023|obp": {
+   "rank": 53,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 10,
+   "value": 0.284974,
+   "median": 0.320104,
+   "eligible": true
+  },
+  "2020-26|2023|krate": {
+   "rank": 37,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 37,
+   "value": 0.232358,
+   "median": 0.21528,
+   "eligible": true
+  },
+  "2020-26|2023|bbrate": {
+   "rank": 26,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 56,
+   "value": 0.077453,
+   "median": 0.069936,
+   "eligible": true
+  },
+  "2020-26|2024|slg": {
+   "rank": 39,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 34,
+   "value": 0.407407,
+   "median": 0.430176,
+   "eligible": true
+  },
+  "2020-26|2024|barrel_rate": {
+   "rank": 41,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 31,
+   "value": 0.061728,
+   "median": 0.080255,
+   "eligible": true
+  },
+  "2020-26|2024|woba": {
+   "rank": 45,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 24,
+   "value": 0.304288,
+   "median": 0.325627,
+   "eligible": true
+  },
+  "2020-26|2024|xwoba": {
+   "rank": 57,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 3,
+   "value": 0.266728,
+   "median": 0.32688,
+   "eligible": true
+  },
+  "2020-26|2024|pull_air_rate": {
+   "rank": 4,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 94,
+   "value": 0.311728,
+   "median": 0.184363,
+   "eligible": true
+  },
+  "2020-26|2024|hard_hit_rate": {
+   "rank": 53,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 10,
+   "value": 0.339506,
+   "median": 0.430904,
+   "eligible": true
+  },
+  "2020-26|2024|obp": {
+   "rank": 52,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 12,
+   "value": 0.292969,
+   "median": 0.320104,
+   "eligible": true
+  },
+  "2020-26|2024|krate": {
+   "rank": 49,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 17,
+   "value": 0.267057,
+   "median": 0.21528,
+   "eligible": true
+  },
+  "2020-26|2024|bbrate": {
+   "rank": 20,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 67,
+   "value": 0.093567,
+   "median": 0.069936,
+   "eligible": true
+  },
+  "2020-26|2025|slg": {
+   "rank": 3,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 96,
+   "value": 0.548387,
+   "median": 0.430176,
+   "eligible": true
+  },
+  "2020-26|2025|barrel_rate": {
+   "rank": 6,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 91,
+   "value": 0.159091,
+   "median": 0.080255,
+   "eligible": true
+  },
+  "2020-26|2025|woba": {
+   "rank": 18,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 70,
+   "value": 0.344926,
+   "median": 0.325627,
+   "eligible": true
+  },
+  "2020-26|2025|xwoba": {
+   "rank": 29,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 51,
+   "value": 0.327038,
+   "median": 0.32688,
+   "eligible": true
+  },
+  "2020-26|2025|pull_air_rate": {
+   "rank": 2,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 98,
+   "value": 0.32,
+   "median": 0.184363,
+   "eligible": true
+  },
+  "2020-26|2025|hard_hit_rate": {
+   "rank": 38,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 36,
+   "value": 0.403409,
+   "median": 0.430904,
+   "eligible": true
+  },
+  "2020-26|2025|obp": {
+   "rank": 53,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 10,
+   "value": 0.284133,
+   "median": 0.320104,
+   "eligible": true
+  },
+  "2020-26|2025|krate": {
+   "rank": 51,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 13,
+   "value": 0.284133,
+   "median": 0.21528,
+   "eligible": true
+  },
+  "2020-26|2025|bbrate": {
+   "rank": 37,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 37,
+   "value": 0.062731,
+   "median": 0.069936,
+   "eligible": true
+  },
+  "2020-26|2026|slg": {
+   "rank": 52,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 12,
+   "value": 0.355372,
+   "median": 0.430176,
+   "eligible": true
+  },
+  "2020-26|2026|barrel_rate": {
+   "rank": 33,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 44,
+   "value": 0.068783,
+   "median": 0.080255,
+   "eligible": true
+  },
+  "2020-26|2026|woba": {
+   "rank": 54,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 8,
+   "value": 0.280674,
+   "median": 0.325627,
+   "eligible": true
+  },
+  "2020-26|2026|xwoba": {
+   "rank": 55,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 6,
+   "value": 0.282727,
+   "median": 0.32688,
+   "eligible": true
+  },
+  "2020-26|2026|pull_air_rate": {
+   "rank": 12,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 81,
+   "value": 0.224868,
+   "median": 0.184363,
+   "eligible": true
+  },
+  "2020-26|2026|hard_hit_rate": {
+   "rank": 49,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 17,
+   "value": 0.365079,
+   "median": 0.430904,
+   "eligible": true
+  },
+  "2020-26|2026|obp": {
+   "rank": 56,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 5,
+   "value": 0.281369,
+   "median": 0.320104,
+   "eligible": true
+  },
+  "2020-26|2026|krate": {
+   "rank": 22,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 63,
+   "value": 0.203422,
+   "median": 0.21528,
+   "eligible": true
+  },
+  "2020-26|2026|bbrate": {
+   "rank": 29,
+   "n_with": 59,
+   "n_pool": 58,
+   "pct": 51,
+   "value": 0.074144,
+   "median": 0.069936,
+   "eligible": true
+  }
+ },
+ "pool": {
+  "n_2015": 104,
+  "n_2020": 58,
+  "n_players_2015": 40
+ },
+ "pool_top_slg": [
+  {
+   "name": "Harper, Bryce",
+   "year": 2021,
+   "slg": 0.614754
+  },
+  {
+   "name": "Schwarber, Kyle",
+   "year": 2025,
+   "slg": 0.562914
+  },
+  {
+   "name": "Hoskins, Rhys",
+   "year": 2021,
+   "slg": 0.529563
+  },
+  {
+   "name": "Harper, Bryce",
+   "year": 2024,
+   "slg": 0.525455
+  },
+  {
+   "name": "Altherr, Aaron",
+   "year": 2017,
+   "slg": 0.516129
+  }
+ ],
+ "pool_top_barrel": [
+  {
+   "name": "Schwarber, Kyle",
+   "year": 2025,
+   "barrel": 0.208333
+  },
+  {
+   "name": "Schwarber, Kyle",
+   "year": 2022,
+   "barrel": 0.200528
+  },
+  {
+   "name": "Harper, Bryce",
+   "year": 2021,
+   "barrel": 0.180556
+  },
+  {
+   "name": "Hoskins, Rhys",
+   "year": 2021,
+   "barrel": 0.169611
+  },
+  {
+   "name": "Schwarber, Kyle",
+   "year": 2023,
+   "barrel": 0.163539
+  },
+  {
+   "name": "Schwarber, Kyle",
+   "year": 2024,
+   "barrel": 0.15625
+  }
+ ],
+ "as1": {
+  "2025 vs 2020-24|pitches_per_pa": {
+   "r1": 3.653137,
+   "r0": 3.950851,
+   "delta": -0.297714,
+   "z": -2.458032,
+   "call": "CHANGED",
+   "n1": 271,
+   "n0": 2116
+  },
+  "2025 vs 2020-24|swing_rate": {
+   "r1": 0.545455,
+   "r0": 0.494861,
+   "delta": 0.050593,
+   "z": 3.01064,
+   "call": "CHANGED",
+   "n1": 990,
+   "n0": 8368
+  },
+  "2025 vs 2020-24|chase_rate": {
+   "r1": 0.307531,
+   "r0": 0.285818,
+   "delta": 0.021713,
+   "z": 0.99224,
+   "call": "SAME",
+   "n1": 478,
+   "n0": 4118
+  },
+  "2025 vs 2020-24|whiff_rate": {
+   "r1": 0.298148,
+   "r0": 0.256943,
+   "delta": 0.041205,
+   "z": 2.048886,
+   "call": "CHANGED",
+   "n1": 540,
+   "n0": 4141
+  },
+  "2025 vs 2020-24|whiff_rate_in_zone": {
+   "r1": 0.244275,
+   "r0": 0.190749,
+   "delta": 0.053525,
+   "z": 2.506656,
+   "call": "CHANGED",
+   "n1": 393,
+   "n0": 2962
+  },
+  "2025 vs 2020-24|ooz_contact_rate": {
+   "r1": 0.557823,
+   "r0": 0.57774,
+   "delta": -0.019917,
+   "z": -0.460645,
+   "call": "SAME",
+   "n1": 147,
+   "n0": 1177
+  },
+  "2025 vs 2020-24|zone_rate": {
+   "r1": 0.515213,
+   "r0": 0.506413,
+   "delta": 0.0088,
+   "z": 0.522712,
+   "call": "SAME",
+   "n1": 986,
+   "n0": 8343
+  },
+  "2025 vs 2020-24|pull_air_rate": {
+   "r1": 0.32,
+   "r0": 0.276824,
+   "delta": 0.043176,
+   "z": 1.197121,
+   "call": "LEANS",
+   "n1": 175,
+   "n0": 1398
+  },
+  "2025 vs 2020-24|barrel_rate": {
+   "r1": 0.159091,
+   "r0": 0.077198,
+   "delta": 0.081893,
+   "z": 3.645457,
+   "call": "CHANGED",
+   "n1": 176,
+   "n0": 1399
+  },
+  "2025 vs 2020-24|hard_hit_rate": {
+   "r1": 0.403409,
+   "r0": 0.361687,
+   "delta": 0.041722,
+   "z": 1.082728,
+   "call": "LEANS",
+   "n1": 176,
+   "n0": 1399
+  },
+  "2025 vs 2020-24|bbrate": {
+   "r1": 0.062731,
+   "r0": 0.085539,
+   "delta": -0.022808,
+   "z": -1.281748,
+   "call": "LEANS",
+   "n1": 271,
+   "n0": 2116
+  },
+  "2025 vs 2020-24|krate": {
+   "r1": 0.284133,
+   "r0": 0.244329,
+   "delta": 0.039804,
+   "z": 1.426958,
+   "call": "LEANS",
+   "n1": 271,
+   "n0": 2116
+  },
+  "2025 vs 2020-24|obp": {
+   "r1": 0.284133,
+   "r0": 0.296823,
+   "delta": -0.01269,
+   "z": -0.431061,
+   "call": "SAME",
+   "n1": 271,
+   "n0": 2109
+  },
+  "2026 vs 2025|pitches_per_pa": {
+   "r1": 3.813688,
+   "r0": 3.653137,
+   "delta": 0.160552,
+   "z": 1.133918,
+   "call": "LEANS",
+   "n1": 526,
+   "n0": 271
+  },
+  "2026 vs 2025|swing_rate": {
+   "r1": 0.52865,
+   "r0": 0.545455,
+   "delta": -0.016805,
+   "z": -0.867421,
+   "call": "SAME",
+   "n1": 2007,
+   "n0": 990
+  },
+  "2026 vs 2025|chase_rate": {
+   "r1": 0.364991,
+   "r0": 0.307531,
+   "delta": 0.057459,
+   "z": 2.194943,
+   "call": "CHANGED",
+   "n1": 1074,
+   "n0": 478
+  },
+  "2026 vs 2025|whiff_rate": {
+   "r1": 0.218662,
+   "r0": 0.298148,
+   "delta": -0.079487,
+   "z": -3.493928,
+   "call": "CHANGED",
+   "n1": 1061,
+   "n0": 540
+  },
+  "2026 vs 2025|whiff_rate_in_zone": {
+   "r1": 0.146487,
+   "r0": 0.244275,
+   "delta": -0.097788,
+   "z": -3.981936,
+   "call": "CHANGED",
+   "n1": 669,
+   "n0": 393
+  },
+  "2026 vs 2025|ooz_contact_rate": {
+   "r1": 0.658163,
+   "r0": 0.557823,
+   "delta": 0.10034,
+   "z": 2.149833,
+   "call": "CHANGED",
+   "n1": 392,
+   "n0": 147
+  },
+  "2026 vs 2025|zone_rate": {
+   "r1": 0.462462,
+   "r0": 0.515213,
+   "delta": -0.052751,
+   "z": -2.71297,
+   "call": "CHANGED",
+   "n1": 1998,
+   "n0": 986
+  },
+  "2026 vs 2025|pull_air_rate": {
+   "r1": 0.224868,
+   "r0": 0.32,
+   "delta": -0.095132,
+   "z": -2.387246,
+   "call": "CHANGED",
+   "n1": 378,
+   "n0": 175
+  },
+  "2026 vs 2025|barrel_rate": {
+   "r1": 0.068783,
+   "r0": 0.159091,
+   "delta": -0.090308,
+   "z": -3.336573,
+   "call": "CHANGED",
+   "n1": 378,
+   "n0": 176
+  },
+  "2026 vs 2025|hard_hit_rate": {
+   "r1": 0.365079,
+   "r0": 0.403409,
+   "delta": -0.03833,
+   "z": -0.866583,
+   "call": "SAME",
+   "n1": 378,
+   "n0": 176
+  },
+  "2026 vs 2025|bbrate": {
+   "r1": 0.074144,
+   "r0": 0.062731,
+   "delta": 0.011414,
+   "z": 0.597222,
+   "call": "SAME",
+   "n1": 526,
+   "n0": 271
+  },
+  "2026 vs 2025|krate": {
+   "r1": 0.203422,
+   "r0": 0.284133,
+   "delta": -0.080711,
+   "z": -2.561528,
+   "call": "CHANGED",
+   "n1": 526,
+   "n0": 271
+  },
+  "2026 vs 2025|obp": {
+   "r1": 0.281369,
+   "r0": 0.284133,
+   "delta": -0.002764,
+   "z": -0.082122,
+   "call": "SAME",
+   "n1": 526,
+   "n0": 271
+  },
+  "2026 vs 2020-24|pitches_per_pa": {
+   "r1": 3.813688,
+   "r0": 3.950851,
+   "delta": -0.137162,
+   "z": -1.451378,
+   "call": "LEANS",
+   "n1": 526,
+   "n0": 2116
+  },
+  "2026 vs 2020-24|swing_rate": {
+   "r1": 0.52865,
+   "r0": 0.494861,
+   "delta": 0.033788,
+   "z": 2.718874,
+   "call": "CHANGED",
+   "n1": 2007,
+   "n0": 8368
+  },
+  "2026 vs 2020-24|chase_rate": {
+   "r1": 0.364991,
+   "r0": 0.285818,
+   "delta": 0.079172,
+   "z": 5.031998,
+   "call": "CHANGED",
+   "n1": 1074,
+   "n0": 4118
+  },
+  "2026 vs 2020-24|whiff_rate": {
+   "r1": 0.218662,
+   "r0": 0.256943,
+   "delta": -0.038281,
+   "z": -2.572241,
+   "call": "CHANGED",
+   "n1": 1061,
+   "n0": 4141
+  },
+  "2026 vs 2020-24|whiff_rate_in_zone": {
+   "r1": 0.146487,
+   "r0": 0.190749,
+   "delta": -0.044262,
+   "z": -2.676474,
+   "call": "CHANGED",
+   "n1": 669,
+   "n0": 2962
+  },
+  "2026 vs 2020-24|ooz_contact_rate": {
+   "r1": 0.658163,
+   "r0": 0.57774,
+   "delta": 0.080423,
+   "z": 2.812602,
+   "call": "CHANGED",
+   "n1": 392,
+   "n0": 1177
+  },
+  "2026 vs 2020-24|zone_rate": {
+   "r1": 0.462462,
+   "r0": 0.506413,
+   "delta": -0.04395,
+   "z": -3.529159,
+   "call": "CHANGED",
+   "n1": 1998,
+   "n0": 8343
+  },
+  "2026 vs 2020-24|pull_air_rate": {
+   "r1": 0.224868,
+   "r0": 0.276824,
+   "delta": -0.051956,
+   "z": -2.028848,
+   "call": "CHANGED",
+   "n1": 378,
+   "n0": 1398
+  },
+  "2026 vs 2020-24|barrel_rate": {
+   "r1": 0.068783,
+   "r0": 0.077198,
+   "delta": -0.008415,
+   "z": -0.549766,
+   "call": "SAME",
+   "n1": 378,
+   "n0": 1399
+  },
+  "2026 vs 2020-24|hard_hit_rate": {
+   "r1": 0.365079,
+   "r0": 0.361687,
+   "delta": 0.003392,
+   "z": 0.121746,
+   "call": "SAME",
+   "n1": 378,
+   "n0": 1399
+  },
+  "2026 vs 2020-24|bbrate": {
+   "r1": 0.074144,
+   "r0": 0.085539,
+   "delta": -0.011394,
+   "z": -0.846457,
+   "call": "SAME",
+   "n1": 526,
+   "n0": 2116
+  },
+  "2026 vs 2020-24|krate": {
+   "r1": 0.203422,
+   "r0": 0.244329,
+   "delta": -0.040907,
+   "z": -1.97679,
+   "call": "CHANGED",
+   "n1": 526,
+   "n0": 2116
+  },
+  "2026 vs 2020-24|obp": {
+   "r1": 0.281369,
+   "r0": 0.296823,
+   "delta": -0.015454,
+   "z": -0.69619,
+   "call": "SAME",
+   "n1": 526,
+   "n0": 2109
+  }
+ },
+ "fs1": {
+  "legs": {
+   "L1": true,
+   "L2": true,
+   "L3": true,
+   "L4": true
+  },
+  "n": 4,
+  "verdict": "STRONG"
+ },
+ "st1": {
+  "held": {
+   "L1": true,
+   "L2": false,
+   "L3": false,
+   "L4": true
+  },
+  "n": 2,
+  "verdict": "MIXED"
+ },
+ "bt1": {
+  "2023": {
+   "swings": 1158,
+   "tracked": 413,
+   "bat_speed": 71.891041,
+   "bat_speed_p90": 79.1,
+   "swing_length": 7.61138,
+   "attack_angle": 8.805422,
+   "fast_swing_rate": 0.430993
+  },
+  "2024": {
+   "swings": 975,
+   "tracked": 913,
+   "bat_speed": 71.719058,
+   "bat_speed_p90": 77.7,
+   "swing_length": 7.543812,
+   "attack_angle": 11.614181,
+   "fast_swing_rate": 0.315444
+  },
+  "2025": {
+   "swings": 540,
+   "tracked": 504,
+   "bat_speed": 73.468651,
+   "bat_speed_p90": 79.77,
+   "swing_length": 7.764484,
+   "attack_angle": 11.933769,
+   "fast_swing_rate": 0.507937
+  },
+  "2026": {
+   "swings": 1061,
+   "tracked": 1007,
+   "bat_speed": 71.007944,
+   "bat_speed_p90": 77.34,
+   "swing_length": 7.614598,
+   "attack_angle": 8.945525,
+   "fast_swing_rate": 0.258193
+  }
+ },
+ "client_frame": {
+  "rows": 11692,
+  "rows_r": 11365,
+  "equals_subject_rows": true
+ },
+ "client_cells": {
+  "2020": {
+   "pa": 115,
+   "games": 32,
+   "obp": 0.287,
+   "slg": 0.366,
+   "barrel": 0.044,
+   "krate": 0.287,
+   "bbrate": 0.104
+  },
+  "2021": {
+   "pa": 315,
+   "games": 92,
+   "obp": 0.308,
+   "slg": 0.437,
+   "barrel": 0.073,
+   "krate": 0.213,
+   "bbrate": 0.086
+  },
+  "2022": {
+   "pa": 593,
+   "games": 149,
+   "obp": 0.3,
+   "slg": 0.441,
+   "barrel": 0.102,
+   "krate": 0.245,
+   "bbrate": 0.078
+  },
+  "2023": {
+   "pa": 583,
+   "games": 152,
+   "obp": 0.283,
+   "slg": 0.387,
+   "barrel": 0.073,
+   "krate": 0.232,
+   "bbrate": 0.077
+  },
+  "2024": {
+   "pa": 513,
+   "games": 131,
+   "obp": 0.29,
+   "slg": 0.407,
+   "barrel": 0.062,
+   "krate": 0.267,
+   "bbrate": 0.092
+  },
+  "2025": {
+   "pa": 271,
+   "games": 67,
+   "obp": 0.28,
+   "slg": 0.548,
+   "barrel": 0.159,
+   "krate": 0.284,
+   "bbrate": 0.059
+  },
+  "2026": {
+   "pa": 527,
+   "games": 133,
+   "obp": 0.277,
+   "slg": 0.355,
+   "barrel": 0.069,
+   "krate": 0.203,
+   "bbrate": 0.07
+  }
+ },
+ "client_approach": {
+  "2025": {
+   "pitches_per_pa": 3.653137,
+   "obp": 0.28,
+   "swing_rate": 0.545455,
+   "whiff_rate": 0.298148,
+   "chase_rate": 0.308,
+   "whiff_rate_iz": 0.244275,
+   "contact_rate_ooz": 0.557823,
+   "pull_air_rate": 0.32,
+   "in_zone_rate": 0.517
+  },
+  "Other years": {
+   "pitches_per_pa": 3.921013,
+   "obp": 0.29,
+   "swing_rate": 0.501398,
+   "whiff_rate": 0.249135,
+   "chase_rate": 0.302,
+   "whiff_rate_iz": 0.182594,
+   "contact_rate_ooz": 0.597833,
+   "pull_air_rate": 0.265766,
+   "in_zone_rate": 0.5
+  }
+ },
+ "approach_client_frame_governed": {
+  "2025": {
+   "pitches_per_pa": 3.653137,
+   "swing_rate": 0.545455,
+   "chase_rate": 0.307531,
+   "whiff_rate": 0.298148,
+   "whiff_rate_in_zone": 0.244275,
+   "ooz_contact_rate": 0.557823,
+   "zone_rate": 0.515213,
+   "pull_air_rate": 0.32,
+   "barrel_rate": 0.159091,
+   "hard_hit_rate": 0.403409,
+   "bbrate": 0.062731,
+   "krate": 0.284133,
+   "obp": 0.284133
+  },
+  "Other years": {
+   "pitches_per_pa": 3.923543,
+   "swing_rate": 0.501398,
+   "chase_rate": 0.302196,
+   "whiff_rate": 0.249135,
+   "whiff_rate_in_zone": 0.182594,
+   "ooz_contact_rate": 0.597833,
+   "zone_rate": 0.497921,
+   "pull_air_rate": 0.265766,
+   "barrel_rate": 0.075408,
+   "hard_hit_rate": 0.362409,
+   "bbrate": 0.08327,
+   "krate": 0.236185,
+   "obp": 0.293738
+  }
+ },
+ "sh1": {
+  "share_2025": 0.206642,
+  "share_base": 0.224953,
+  "z": -0.681939,
+  "call": "SAME",
+  "verdict": "not shielded",
+  "share_2026": 0.256654,
+  "call_2026": "LEANS",
+  "z_2026": 1.543185,
+  "lhp_pa_2025": 56,
+  "pa_2025": 271,
+  "by_year": {
+   "2020": 0.313043,
+   "2021": 0.285714,
+   "2022": 0.217905,
+   "2023": 0.201377,
+   "2024": 0.202729,
+   "2025": 0.206642,
+   "2026": 0.256654
+  }
+ },
+ "pl1": {
+  "v_xwoba_lhp": 0.264118,
+  "pool_median_lhp": 0.286747,
+  "n_lhp": 43,
+  "leg_a": true,
+  "v_gap": 0.042908,
+  "pool_median_gap": 0.036343,
+  "n_gap": 41,
+  "leg_b": true,
+  "kp_lhp": {
+   "n": 43,
+   "percentile": 30,
+   "rank": 31
+  },
+  "kp_gap": {
+   "n": 41,
+   "percentile": 46,
+   "rank": 23
+  },
+  "verdict": "PLATOON RISK"
+ },
+ "platoon_career": {
+  "L": {
+   "pa": 667,
+   "ba": 0.252033,
+   "obp": 0.303759,
+   "slg": 0.36748,
+   "woba": 0.294551,
+   "xwoba": 0.264118,
+   "barrel": 0.042105,
+   "hh": 0.273684,
+   "hr_pa": 0.016492,
+   "krate": 0.217391
+  },
+  "R": {
+   "pa": 2246,
+   "ba": 0.217434,
+   "obp": 0.289603,
+   "slg": 0.430906,
+   "woba": 0.310014,
+   "xwoba": 0.307026,
+   "barrel": 0.096076,
+   "hh": 0.395805,
+   "hr_pa": 0.044524,
+   "krate": 0.247551
+  }
+ },
+ "platoon_era": {
+  "2020-24|L": {
+   "pa": 476,
+   "woba": 0.299017,
+   "xwoba": 0.259181,
+   "slg": 0.373576,
+   "hh": 0.250737,
+   "barrel": 0.035398,
+   "chase": 0.286624,
+   "whiff": 0.231591
+  },
+  "2020-24|R": {
+   "pa": 1640,
+   "woba": 0.310555,
+   "xwoba": 0.307924,
+   "slg": 0.426521,
+   "hh": 0.39717,
+   "barrel": 0.090566,
+   "chase": 0.285629,
+   "whiff": 0.263413
+  },
+  "2025|L": {
+   "pa": 56,
+   "woba": 0.30825,
+   "xwoba": 0.297928,
+   "slg": 0.38,
+   "hh": 0.378378,
+   "barrel": 0.081081,
+   "chase": 0.28,
+   "whiff": 0.292035
+  },
+  "2025|R": {
+   "pa": 215,
+   "woba": 0.354523,
+   "xwoba": 0.334656,
+   "slg": 0.590909,
+   "hh": 0.410072,
+   "barrel": 0.179856,
+   "chase": 0.314815,
+   "whiff": 0.299766
+  },
+  "2026|L": {
+   "pa": 135,
+   "woba": 0.273222,
+   "xwoba": 0.267319,
+   "slg": 0.34127,
+   "hh": 0.313131,
+   "barrel": 0.050505,
+   "chase": 0.362963,
+   "whiff": 0.181481
+  },
+  "2026|R": {
+   "pa": 391,
+   "woba": 0.28326,
+   "xwoba": 0.288075,
+   "slg": 0.360335,
+   "hh": 0.383513,
+   "barrel": 0.075269,
+   "chase": 0.365672,
+   "whiff": 0.231353
+  }
+ },
+ "lineup_2026": {
+  "pa_total": 6079,
+  "lhb_share": 0.567034,
+  "lhb_vs_lhp_woba": 0.322356,
+  "lhb_vs_lhp_xwoba": 0.319282,
+  "lhb_vs_lhp_pa": 949
+ },
+ "hg": {
+  "2025|L|breaking": {
+   "pitches": 73,
+   "pa": 16,
+   "usage": 0.350962,
+   "woba": 0.2205,
+   "xwoba": 0.192125,
+   "slg": 0.25,
+   "whiff": 0.282051,
+   "chase": 0.333333,
+   "hh": 0.181818,
+   "barrel": 0.0,
+   "bips": 11,
+   "barrels": 0,
+   "putaway": 0.217,
+   "small": true
+  },
+  "2025|L|fastball": {
+   "pitches": 125,
+   "pa": 36,
+   "usage": 0.600962,
+   "woba": 0.3815,
+   "xwoba": 0.367082,
+   "slg": 0.5,
+   "whiff": 0.287879,
+   "chase": 0.22807,
+   "hh": 0.5,
+   "barrel": 0.125,
+   "bips": 24,
+   "barrels": 3,
+   "putaway": 0.25,
+   "small": false
+  },
+  "2025|L|offspeed": {
+   "pitches": 10,
+   "pa": 4,
+   "usage": 0.048077,
+   "woba": 0.0,
+   "xwoba": 0.09875,
+   "slg": 0.0,
+   "whiff": 0.375,
+   "chase": 0.5,
+   "hh": 0.0,
+   "barrel": 0.0,
+   "bips": 2,
+   "barrels": 0,
+   "putaway": 0.286,
+   "small": true
+  },
+  "2025|R|breaking": {
+   "pitches": 216,
+   "pa": 45,
+   "usage": 0.277635,
+   "woba": 0.295311,
+   "xwoba": 0.232395,
+   "slg": 0.475,
+   "whiff": 0.288462,
+   "chase": 0.295652,
+   "hh": 0.214286,
+   "barrel": 0.142857,
+   "bips": 28,
+   "barrels": 4,
+   "putaway": 0.246,
+   "small": false
+  },
+  "2025|R|fastball": {
+   "pitches": 434,
+   "pa": 126,
+   "usage": 0.557841,
+   "woba": 0.309056,
+   "xwoba": 0.332381,
+   "slg": 0.474576,
+   "whiff": 0.314741,
+   "chase": 0.290155,
+   "hh": 0.4625,
+   "barrel": 0.175,
+   "bips": 80,
+   "barrels": 14,
+   "putaway": 0.325,
+   "small": false
+  },
+  "2025|R|offspeed": {
+   "pitches": 128,
+   "pa": 43,
+   "usage": 0.164524,
+   "woba": 0.549721,
+   "xwoba": 0.448338,
+   "slg": 1.05,
+   "whiff": 0.263889,
+   "chase": 0.414286,
+   "hh": 0.451613,
+   "barrel": 0.225806,
+   "bips": 31,
+   "barrels": 7,
+   "putaway": 0.275,
+   "small": false
+  },
+  "2026|L|breaking": {
+   "pitches": 212,
+   "pa": 54,
+   "usage": 0.408478,
+   "woba": 0.247556,
+   "xwoba": 0.262556,
+   "slg": 0.294118,
+   "whiff": 0.229358,
+   "chase": 0.385246,
+   "hh": 0.225,
+   "barrel": 0.025,
+   "bips": 40,
+   "barrels": 1,
+   "putaway": 0.153,
+   "small": false
+  },
+  "2026|L|fastball": {
+   "pitches": 286,
+   "pa": 77,
+   "usage": 0.55106,
+   "woba": 0.295948,
+   "xwoba": 0.265455,
+   "slg": 0.388889,
+   "whiff": 0.152318,
+   "chase": 0.348485,
+   "hh": 0.368421,
+   "barrel": 0.070175,
+   "bips": 57,
+   "barrels": 4,
+   "putaway": 0.176,
+   "small": false
+  },
+  "2026|L|offspeed": {
+   "pitches": 21,
+   "pa": 4,
+   "usage": 0.040462,
+   "woba": 0.18225,
+   "xwoba": 0.3675,
+   "slg": 0.0,
+   "whiff": 0.1,
+   "chase": 0.3125,
+   "hh": 0.5,
+   "barrel": 0.0,
+   "bips": 2,
+   "barrels": 0,
+   "putaway": 0.067,
+   "small": true
+  },
+  "2026|R|breaking": {
+   "pitches": 401,
+   "pa": 94,
+   "usage": 0.271496,
+   "woba": 0.26233,
+   "xwoba": 0.246128,
+   "slg": 0.317647,
+   "whiff": 0.248677,
+   "chase": 0.376106,
+   "hh": 0.258065,
+   "barrel": 0.064516,
+   "bips": 62,
+   "barrels": 4,
+   "putaway": 0.187,
+   "small": false
+  },
+  "2026|R|fastball": {
+   "pitches": 860,
+   "pa": 221,
+   "usage": 0.582261,
+   "woba": 0.27495,
+   "xwoba": 0.299484,
+   "slg": 0.349754,
+   "whiff": 0.214894,
+   "chase": 0.321839,
+   "hh": 0.459627,
+   "barrel": 0.086957,
+   "bips": 161,
+   "barrels": 14,
+   "putaway": 0.207,
+   "small": false
+  },
+  "2026|R|offspeed": {
+   "pitches": 216,
+   "pa": 72,
+   "usage": 0.146242,
+   "woba": 0.314083,
+   "xwoba": 0.3005,
+   "slg": 0.411765,
+   "whiff": 0.269231,
+   "chase": 0.478873,
+   "hh": 0.296296,
+   "barrel": 0.055556,
+   "bips": 54,
+   "barrels": 3,
+   "putaway": 0.187,
+   "small": false
+  }
+ },
+ "hand": {
+  "2025|L": {
+   "pa": 56,
+   "chase": 0.28,
+   "whiff": 0.292035,
+   "woba": 0.30825,
+   "xwoba": 0.297928
+  },
+  "2025|R": {
+   "pa": 215,
+   "chase": 0.314815,
+   "whiff": 0.299766,
+   "woba": 0.354523,
+   "xwoba": 0.334656
+  },
+  "2026|L": {
+   "pa": 135,
+   "chase": 0.362963,
+   "whiff": 0.181481,
+   "woba": 0.273222,
+   "xwoba": 0.267319
+  },
+  "2026|R": {
+   "pa": 391,
+   "chase": 0.365672,
+   "whiff": 0.231353,
+   "woba": 0.28326,
+   "xwoba": 0.288075
+  }
+ },
+ "vs1": {
+  "2020-24|High Velo": {
+   "pitches": 1433,
+   "pa": 375,
+   "woba": 0.276844,
+   "xwoba": 0.283423,
+   "whiff": 0.273885,
+   "hh": 0.420561,
+   "swings": 785
+  },
+  "2020-24|Less than 95 mph": {
+   "pitches": 3263,
+   "pa": 828,
+   "woba": 0.349742,
+   "xwoba": 0.322259,
+   "whiff": 0.207196,
+   "hh": 0.373514,
+   "swings": 1612
+  },
+  "2025|High Velo": {
+   "pitches": 229,
+   "pa": 66,
+   "woba": 0.339864,
+   "xwoba": 0.361098,
+   "whiff": 0.333333,
+   "hh": 0.567568,
+   "swings": 135
+  },
+  "2025|Less than 95 mph": {
+   "pitches": 330,
+   "pa": 96,
+   "woba": 0.315042,
+   "xwoba": 0.325651,
+   "whiff": 0.291209,
+   "hh": 0.41791,
+   "swings": 182
+  },
+  "2026|High Velo": {
+   "pitches": 453,
+   "pa": 118,
+   "woba": 0.243085,
+   "xwoba": 0.263059,
+   "whiff": 0.235294,
+   "hh": 0.394737,
+   "swings": 272
+  },
+  "2026|Less than 95 mph": {
+   "pitches": 693,
+   "pa": 180,
+   "woba": 0.304822,
+   "xwoba": 0.308806,
+   "whiff": 0.17192,
+   "hh": 0.457746,
+   "swings": 349
+  }
+ },
+ "pull_air_ctx": {
+  "2020": {
+   "value": 0.25,
+   "pct": 87,
+   "rank": 12,
+   "n_with": 105
+  },
+  "2021": {
+   "value": 0.188073,
+   "pct": 53,
+   "rank": 49,
+   "n_with": 105
+  },
+  "2022": {
+   "value": 0.293367,
+   "pct": 94,
+   "rank": 7,
+   "n_with": 105
+  },
+  "2023": {
+   "value": 0.285354,
+   "pct": 94,
+   "rank": 7,
+   "n_with": 105
+  },
+  "2024": {
+   "value": 0.311728,
+   "pct": 97,
+   "rank": 4,
+   "n_with": 105
+  },
+  "2025": {
+   "value": 0.32,
+   "pct": 99,
+   "rank": 2,
+   "n_with": 105
+  },
+  "2026": {
+   "value": 0.224868,
+   "pct": 79,
+   "rank": 22,
+   "n_with": 105
+  },
+  "pool_median": 0.185209
+ },
+ "bl1": {
+  "cells": 39,
+  "cells_ge_30": 11,
+  "median_pa": 11.0
+ },
+ "spray": {
+  "2020-24": {
+   "bip": 1398,
+   "air_share": 0.623033,
+   "pull_share": 0.556509,
+   "pull_air_of_air": 0.444317
+  },
+  "2025": {
+   "bip": 175,
+   "air_share": 0.702857,
+   "pull_share": 0.577143,
+   "pull_air_of_air": 0.455285
+  },
+  "2026": {
+   "bip": 378,
+   "air_share": 0.60582,
+   "pull_share": 0.494709,
+   "pull_air_of_air": 0.371179
+  }
+ },
+ "postseason": {
+  "2023|F": {
+   "pa": 6,
+   "hr": 0,
+   "slg": 0.0
+  },
+  "2025|D": {
+   "pa": 17,
+   "hr": 2,
+   "slg": 1.0
+  },
+  "2025|L": {
+   "pa": 29,
+   "hr": 0,
+   "slg": 0.214286
+  },
+  "2025|W": {
+   "pa": 35,
+   "hr": 1,
+   "slg": 0.322581
+  }
+ },
+ "hp": {
+  "HP-01": {
+   "verdict": "NOT CONFIRMED",
+   "result": "log 67 games with a PA; client frame 67; CI-3 public 71 G"
+  },
+  "HP-02": {
+   "verdict": "NOT CONFIRMED",
+   "result": "2025 0.284; minimum is 2026 (0.281); 2023 0.285"
+  },
+  "HP-03": {
+   "verdict": "NOT CONFIRMED",
+   "result": "2021 0.318 (315 PA), 2022 0.302 (592 PA); client legacy OBP 2021 0.308, 2022 0.300"
+  },
+  "HP-04": {
+   "verdict": "NOT CONFIRMED",
+   "result": "governed 0.548; client code on today's file 0.548; CI-3 public .548"
+  },
+  "HP-05": {
+   "verdict": "NOT CONFIRMED",
+   "result": "governed 0.1591 (28/176 BIP); client code 0.159; CI-3 15.9%"
+  },
+  "HP-06": {
+   "verdict": "PARTLY",
+   "result": "K% 2025 0.284 (max = 2020); BB% 2025 0.063 (min = 2025, 0.063)"
+  },
+  "HP-07": {
+   "verdict": "PARTLY",
+   "result": "SLG rank 3 of 105 (98th pct); barrel rank 6 of 105 (95th pct)"
+  },
+  "HP-08": {
+   "verdict": "CONFIRMED",
+   "result": "SLG 0.355 vs median 0.423 (12th pct); barrel 0.0688 vs median 0.0692 (49th pct)"
+  },
+  "HP-09": {
+   "verdict": "CONFIRMED",
+   "result": "9/9 reproduce. fewer pitches per PA: 3.653 vs 3.921 ok / AS-1 CHANGED; on base less: 0.280 vs 0.290 ok / AS-1 SAME; swung more, 55% vs 50%: 0.545 vs 0.501 ok / AS-1 CHANGED; whiff 30% from 25%: 0.298 vs 0.249 ok / AS-1 CHANGED; chased a bit more, 31% vs 30%: 0.308 vs 0.302 ok / AS-1 SAME; whiffed more in the zone: 0.244 vs 0.183 ok / AS-1 CHANGED; OOZ contact 55% from 60%: 0.558 vs 0.598 ok / AS-1 SAME; pull-air over 31%, up from 26.5%: 0.320 vs 0.266 ok / AS-1 LEANS; saw more pitches in the zone: 0.517 vs 0.500 ok / AS-1 SAME"
+  },
+  "HP-10": {
+   "verdict": "CONFIRMED",
+   "result": "vs LHP 0.252/0.304/0.367, barrel 0.042, HH 0.274, HR/PA 0.016 (667 PA) | vs RHP 0.217/0.290/0.431, 0.096, 0.396, 0.045 (2246 PA)"
+  },
+  "HP-11": {
+   "verdict": "NOT CONFIRMED",
+   "result": "PA vs LHP 2025 0.207 (56/271) vs 2020-24 0.225: z -0.68, SAME"
+  },
+  "HP-12": {
+   "verdict": "CONFIRMED",
+   "result": "HH vs LHP 0.378 vs 0.251 (56 PA); wOBA gain vs RHP +0.044, vs LHP +0.009; SLG vs RHP 0.591 vs 0.427"
+  },
+  "HP-13": {
+   "verdict": "CONFIRMED",
+   "result": "chase 0.280 -> 0.363; whiff 0.292 -> 0.181; breaking share 0.351 -> 0.408; FB barrel 0.125 (3/24) -> 0.070 (4/57)"
+  },
+  "HP-14": {
+   "verdict": "CONFIRMED",
+   "result": "chase 0.315 -> 0.366; whiff 0.300 -> 0.231; offspeed whiff 0.264 -> 0.269, share 0.165 -> 0.146, chase 0.414 -> 0.479, HH 0.452 -> 0.296; wOBA 0.550 -> 0.314"
+  },
+  "HP-15": {
+   "verdict": "NOT CONFIRMED",
+   "result": "0.217 (2025, 16 PA) -> 0.153 (2026, 54 PA)"
+  }
+ },
+ "figs": {
+  "f5_fit": {
+   "r2": 0.5171926891680946,
+   "n": 104,
+   "slope": 0.9703373547709329,
+   "intercept": 0.3523762513979594,
+   "position_2025": "above the line",
+   "position_2026": "below the line",
+   "resid_2025": 0.04163899348085842,
+   "resid_2026": -0.06374713158750323,
+   "resid_rank_high_2025": 13,
+   "resid_rank_low_2026": 7
+  },
+  "su1": {
+   "start_pa": 117,
+   "end_pa": 271,
+   "n_pa": 155,
+   "lo": 0.34060546875,
+   "hi": 0.3785454545454545,
+   "final": 0.3449259259259259,
+   "rule": "earliest PA after which the 2025 running wOBA never falls below its final value - .005"
+  }
+ }
+}
