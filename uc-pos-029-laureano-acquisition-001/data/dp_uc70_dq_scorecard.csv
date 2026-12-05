@@ -1,0 +1,32 @@
+rule,status,detail
+LIN-1,PASS,34 files pinned (K69 + its K68 / K59 chains)
+EN-1,PASS,entity lock: batter == 657656 only
+EN-2,PASS,no PITCH_KEY duplicates in the subject frame
+GT-1,PASS,rates on regular season only; 179 postseason pitches in their own ledger
+TP-1,PASS,"truncated_pa rows set non-terminal: {2023: 1, 2025: 1}"
+AN-1,PASS,last regular-season game 2026-05-30 <= anchor 2026-10-01
+POOL-0,PASS,subject never appears in the Phillies house log (he has not been a Phillie)
+REC-1,PASS,2026 governed 0.203/0.286/0.374 vs CI-2 .203/.286/.374
+REC-2,PASS,2025 governed OPS 0.8547 vs CI-3 .855 (band ±.003)
+REC-3,PASS,2025 governed HR 24 vs CI-3 24
+CM-1,PASS,"cumulative endpoints (PA, wOBA, OBP, SLG, OPS) equal the season panel for all 9 seasons"
+POOL-1,PASS,"pool: 104 batter-seasons >= 250 PA, one row each"
+DEF-1,PASS,"subject season_panel == hitter_seasons(subject) on OBP, SLG, BB%, K%, xwOBA every season (one definition for pool and subject)"
+POOL-3,PASS,CR-1 pool: 93 Phillies RHB-seasons with >= 50 PA vs LHP; gap pool 58
+PT-1,WARN,"PT-1 band (2015-23, 20 RHB seasons 250-450 PA) covers 50% of 6 2024-26 seasons (bar 70-90%)"
+CDE-1,PASS,hit coordinates on 99.8% of BIP (DEN-1 denominator)
+CDE-2,PASS,launch_speed on 99.3% of BIP
+CDE-3,PASS,pitch_type on 99.60% of pitches
+CDE-4,PASS,"release_speed on every fastball row used by HV-1 (6,799)"
+CDE-5,PASS,base-state columns present; men-on share 43.4% (sanity < 70%)
+CDE-6,PASS,"bat_speed tracked-swing coverage by year: {2018: 0.0, 2019: 0.0, 2020: 0.0, 2021: 0.0, 2022: 0.0, 2023: 0.388, 2024: 0.942, 2025: 0.97, 2026: 0.928}"
+EN-3,PASS,"client frame nphl[player_name == 'Laureano, Ramón'] = 12454 rows, subject file 12454"
+ML-1,PASS,subject excluded: 0 corpus rows carry batter 657656 (36 career files + house log)
+ML-4,PASS,"corpus de-duped on PITCH_KEY: 561,855 -> 561,855 pitches"
+ML-2,PASS,"516 target rows built from lags < t only (asserted per row); tune 381, test 135"
+ML-3,PASS,"test set (targets 2024-26, 135 rows, 42 primary) read once, after selection of M3"
+PF-1,WARN,"M3: test primary RMSE 0.0553 vs B0 0.0684 / B1 0.0593 / B2 0.0523; 80% PI coverage 74% -> SCENARIO ONLY (gate outcome, filed fallback applied)"
+ML-7,WARN,"tuned constants at the top of their grid: {'k_o': 1500, 'k_g': 8000} (the data asked for more regression than the grid offered; not widened after the test read)"
+ML-5,PASS,80% PI coverage on test primary rows 73.8% (bar 70-90%); all test rows 80.7%
+ML-6,PASS,overfitting check: test vs tune primary RMSE +16.9% (warn beyond +25%)
+PF-2,PASS,projection identity: share-weighted hand projections equal the overall level (M2 allocation)

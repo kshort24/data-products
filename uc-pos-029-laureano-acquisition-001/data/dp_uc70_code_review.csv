@@ -1,0 +1,10 @@
+cr,finding,on_this_player,recommendation
+CR-1,"Cells 1-2: `game_type` is commented out of the level but never filtered, so postseason PA sit inside every rate.",43 postseason PA (2018-24) are in the client's season x hand cells,"Filter `df[df.game_type == 'R']` once, at the top, as the Torres scratch did."
+CR-2,Cell 3 builds the share scatter on `pos` with every game type: the frame carries spring training (S) and exhibition (E) rows as well as postseason.,"game types in the scatter frame: D, E, F, L, R, S, W",Filter `pos` to `game_type == 'R'` before `nresults`; a spring-training PA vs a lefty is not usage.
+CR-3,Cell 3 compares Phillies-only seasons (`pos`) with Laureano's full career (`nphl`).,his 2023-25 shares mix two clubs each; the comps' are Phillies PA only,Fine for the usage question (Phillies usage is what is forecast); label the axis 'PA with the club'.
+CR-4,The subtitle hard-codes '67 Phillies RHB player-seasons'.,the frame yields 59 Phillies rows plus his 9 seasons,Compute the count in the f-string.
+CR-5,"Back-of-envelope: 125 + 225 = 350, but 125 / 350 = 35.7%, not 35%.",35% of 350 is 122.5 PA vs LHP,"Carry the share, not the count, as the input."
+CR-6,The question says 'at-bats against LHPs in 2026'.,he signed for 2027 (CI-1); 2026 is already in the log,"Label the forecast 2027; count PA, not AB."
+CR-7,The spray cell plots `loc_x` / `loc_y` straight from `nphl`.,does not run on the parquet schema (AttributeError: 'DataFrame' object has no attribute 'loc_y'),Call `build_bip` (gate -> derive_loc -> hit_direction -> convention assert) first; `.copy()` the slice before adding a column.
+CR-8,"Velocity cells use FF + SI only, `>= 95` / `>= 96`, every game type.","95+: yours .361 wOBA on 462 PA vs governed .367 on 458 (regular season, house fastball group)","Use `velo_segment` (house cut 94.9 on the fastball group) and print PA; compare xwOBA, not OPS."
+CR-9,The EV box plot uses every BIP row incl. postseason and rows with no launch_speed.,43 postseason PA; EV missing on a handful of BIP,"Regular season, `launch_speed.notna()`; add EV90 per season as the summary line (done in F9)."

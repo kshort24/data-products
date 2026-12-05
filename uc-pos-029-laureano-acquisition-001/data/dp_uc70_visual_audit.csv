@@ -1,0 +1,13 @@
+figure,V1,V2,V3,V4,V5,V6,V7,source
+f1_kpi_table,N-A,N-A,N-A,N-A,N-A,N-A,N-A,season_panel;headlines.career
+f2_cum_woba,PASS,PASS,N-A,N-A,PASS,PASS,PASS,cumulative_by_pa;season_panel;headlines.career
+f3_cum_ops,PASS,PASS,N-A,N-A,PASS,PASS,PASS,cumulative_by_pa;season_panel;headlines.career
+f4_platoon_context,PASS,PASS,N-A,N-A,PASS,PASS,PASS,cr1_pool_rhb_by_hand;platoon_by_year;platoon_career;platoon_recent;headlines.cr1
+f5_lhp_share_pt1,PASS,PASS,N-A,N-A,PASS,PASS,PASS,pt1_rhb_seasons;subject_lhp_share_by_year;pt1_role_regulars;pt1_role_bench;headlines.pt1
+f6_pf1_backtest,PASS,PASS,N-A,N-A,PASS,PASS,PASS,pf1_scores;pf1_bootstrap_vs_b2;headlines.pf1
+f7_forecast_2027,PASS,PASS,N-A,N-A,PASS,PASS,PASS,platoon_by_year;pf1_model.json;headlines.pf1.proj;headlines.pf1.proj_no26
+f8_run_value,PASS,PASS,N-A,N-A,PASS,PASS,PASS,headlines.rv1;headlines.pf1.cand_runs
+f9_spray_by_era,PASS,PASS,N-A,N-A,PASS,PASS,PASS,spray_bip;direction_by_era;direction_damage;field_outline.json
+f10_middle_context,PASS,PASS,N-A,N-A,PASS,PASS,PASS,pool_hitter_seasons_250;season_panel;kp1_ranks;headlines.mf1
+f11_velocity,PASS,PASS,PASS,N-A,PASS,PASS,PASS,hv1_fastball_velo;hv1_pool_batters;headlines.hv1;headlines.velo
+f12_exit_velocity,PASS,PASS,PASS,N-A,PASS,PASS,PASS,ev_bip;season_panel;headlines.hh1

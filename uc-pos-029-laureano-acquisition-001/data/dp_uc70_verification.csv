@@ -1,0 +1,66 @@
+family,check,status,detail
+A,pin dp_uc69_kernel.py,PASS,b4417f2918686184 vs frozen b4417f2918686184
+A,pin dp_uc69_pins.json,PASS,5d03dc2e0ec9346e vs frozen 5d03dc2e0ec9346e
+A,kernel imports K69 by module,PASS,no inherited file copied
+A,"forecast module imports the kernel, not a copy",PASS,dp_uc70_forecast.py
+B,one batter id,PASS,[657656]
+B,no PITCH_KEY duplicates,PASS,12454 rows
+B,truncated_pa rows = 2,PASS,TP-1 population
+B,regular-season rows,PASS,12275 vs headline 12275
+B,postseason PA ledger,PASS,43 vs 43
+B,season line 2018,PASS,PA 176 OBP .358 SLG .474 wOBA .358 HR 5
+B,season line 2019,PASS,PA 481 OBP .340 SLG .521 wOBA .356 HR 24
+B,season line 2020,PASS,PA 222 OBP .338 SLG .366 wOBA .315 HR 6
+B,season line 2021,PASS,PA 378 OBP .317 SLG .443 wOBA .328 HR 14
+B,season line 2022,PASS,PA 383 OBP .287 SLG .376 wOBA .294 HR 13
+B,season line 2023,PASS,PA 404 OBP .304 SLG .371 wOBA .298 HR 9
+B,season line 2024,PASS,PA 309 OBP .311 SLG .437 wOBA .324 HR 11
+B,season line 2025,PASS,PA 488 OBP .342 SLG .512 wOBA .364 HR 24
+B,season line 2026,PASS,PA 206 OBP .286 SLG .374 wOBA .292 HR 7
+C,hitter-season pool (>= 250 PA) size,PASS,104 vs 104
+C,PT-1 band (10/50/90) recomputed,PASS,[0.2338 0.2981 0.4275] n 26
+C,RO-1 medians recomputed,PASS,"men on 0.4516, RISP 0.2629"
+C,CR-1 pool n and median vs LHP,PASS,"n 93, median 0.3319 vs 0.3319"
+D,career xwOBA vs LHP,PASS,0.3477 vs 0.3477
+D,career xwOBA vs RHP,PASS,0.3233 vs 0.3233
+D,career straightaway share (DR-1 re-implemented),PASS,0.2111
+D,fastball xwOBA above 94.9 (FF/SI/FC),PASS,"0.3420 vs 0.3420 (house group, tol .010)"
+D,fastball xwOBA above 95.9 (FF/SI/FC),PASS,"0.2935 vs 0.2935 (house group, tol .010)"
+D,career RISP share,PASS,0.2432
+D,career share vs LHP,PASS,0.3010
+D,career EV90,PASS,105.10
+D,2026 line equals CI-2 (.203/.286/.374),PASS,REC-1
+E,CR-1 verdict,PASS,PARTIAL
+E,MF-1 percentile and verdict,PASS,77th -> CONFIRMED
+E,HV-1 verdict,PASS,HOLDS UP
+E,HH-1 verdict,PASS,NOT CONFIRMED
+E,HP-02 call,PASS,CONFIRMED
+F,test RMSE B0,PASS,0.06844
+F,test RMSE B1,PASS,0.05931
+F,test RMSE B2,PASS,0.05227
+F,test RMSE M1,PASS,0.05156
+F,test RMSE M2,PASS,0.05240
+F,test RMSE M2x,PASS,0.05191
+F,test RMSE M3,PASS,0.05532
+F,selection = tuning winner (filed rule),PASS,M3
+F,"no test target before 2024, no tune target after 2023",PASS,"test 2024-2026, tune 2017-2023"
+F,subject not in any target row,PASS,ML-1
+F,PI coverage recomputed,PASS,0.7381
+F,PF-1 status from the filed bar,PASS,SCENARIO ONLY
+F,slider level+gap reproduces each candidate at 125/225,PASS,dashboard re-pricing is exact at the published scenario
+F,RV-1 range recomputed,PASS,+2.43 to +5.39
+F,model card status matches,PASS,output contract
+G,report: vs-LHP range,PASS,.338–.349
+G,report: PF-1 status,PASS,SCENARIO ONLY
+G,report: CR-1 xwOBA vs LHP,PASS,.348
+G,report: middle share,PASS,MF-1
+G,dashboard: vs-LHP range,PASS,.338–.349
+G,dashboard: PF-1 status,PASS,SCENARIO ONLY
+G,dashboard: CR-1 xwOBA vs LHP,PASS,.348
+G,dashboard: middle share,PASS,MF-1
+G,report: role75 LHP PA,PASS,PT-1 role scenario
+G,report: season label 2027,PASS,G-1
+G,"dashboard: plotly from CDN, not inlined",PASS,MLB CLAUDE.md
+H,no medical inference,PASS,[]
+H,every 'hip' mention sits next to its CI-2 label,PASS,3 mentions
+H,350 PA labelled as the client's input,PASS,A-3

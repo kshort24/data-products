@@ -1,0 +1,154 @@
+{
+ "f1_kpi_table": {
+  "spec": {
+   "table": true
+  },
+  "source": [
+   "season_panel",
+   "headlines.career"
+  ],
+  "title": "Nine seasons, five clubs: 2025 was the loudest bat of his career; 2026 stopped in May"
+ },
+ "f2_cum_woba": {
+  "spec": {
+   "cumulative": true,
+   "context": true,
+   "time_axis": true
+  },
+  "source": [
+   "cumulative_by_pa",
+   "season_panel",
+   "headlines.career"
+  ],
+  "title": "Cumulative wOBA: 2025 ran above every other season from mid-May on"
+ },
+ "f3_cum_ops": {
+  "spec": {
+   "cumulative": true,
+   "context": true,
+   "time_axis": true
+  },
+  "source": [
+   "cumulative_by_pa",
+   "season_panel",
+   "headlines.career"
+  ],
+  "title": "Cumulative OPS: 2026 never got above .700 after its first month"
+ },
+ "f4_platoon_context": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "cr1_pool_rhb_by_hand",
+   "platoon_by_year",
+   "platoon_career",
+   "platoon_recent",
+   "headlines.cr1"
+  ],
+  "title": "He hits lefties well, and righties nearly as well: a good bat, not a platoon specialist"
+ },
+ "f5_lhp_share_pt1": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "pt1_rhb_seasons",
+   "subject_lhp_share_by_year",
+   "pt1_role_regulars",
+   "pt1_role_bench",
+   "headlines.pt1"
+  ],
+  "title": "125 of 350 PA vs lefties is a reasonable call; the scratch's '75% of a regular' rule lands at 119"
+ },
+ "f6_pf1_backtest": {
+  "spec": {
+   "context": false
+  },
+  "source": [
+   "pf1_scores",
+   "pf1_bootstrap_vs_b2",
+   "headlines.pf1"
+  ],
+  "title": "The forecast gate: heavy regression beats his own history easily; nothing beats 'league-average vs lefties' by more than noise"
+ },
+ "f7_forecast_2027": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "platoon_by_year",
+   "pf1_model.json",
+   "headlines.pf1.proj",
+   "headlines.pf1.proj_no26"
+  ],
+  "title": "2027, scenario only: about a .338\u2013.349 wOBA hitter vs lefties and .317\u2013.328 vs righties"
+ },
+ "f8_run_value": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "headlines.rv1",
+   "headlines.pf1.cand_runs"
+  ],
+  "title": "350 PA of Laureano: about +2 to +5 runs above average, a few runs better than the bench line it replaces"
+ },
+ "f9_spray_by_era": {
+  "spec": {
+   "discrete": true,
+   "context": false
+  },
+  "source": [
+   "spray_bip",
+   "direction_by_era",
+   "direction_damage",
+   "field_outline.json"
+  ],
+  "title": "He does not go up the middle much (21% of balls in play, 77th pct): and up the middle is where his best contact goes"
+ },
+ "f10_middle_context": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "pool_hitter_seasons_250",
+   "season_panel",
+   "kp1_ranks",
+   "headlines.mf1"
+  ],
+  "title": "Middle of the field: confirmed, a pull-and-oppo hitter in the bottom quarter for going straightaway"
+ },
+ "f11_velocity": {
+  "spec": {
+   "discrete": true,
+   "context": true,
+   "distribution": true
+  },
+  "source": [
+   "hv1_fastball_velo",
+   "hv1_pool_batters",
+   "headlines.hv1",
+   "headlines.velo"
+  ],
+  "title": "You were right twice: 95 mph barely dents him; 96 is where the fall starts"
+ },
+ "f12_exit_velocity": {
+  "spec": {
+   "discrete": true,
+   "context": true,
+   "distribution": true
+  },
+  "source": [
+   "ev_bip",
+   "season_panel",
+   "headlines.hh1"
+  ],
+  "title": "Hard enough, not exceptional: his EV90 sits mid-pool; what stands out is how often the hard ones are barrels"
+ }
+}
