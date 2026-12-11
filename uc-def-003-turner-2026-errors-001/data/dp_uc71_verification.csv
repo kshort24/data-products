@@ -1,0 +1,44 @@
+family,check,got,expected,result
+A,EC-1 2026 Turner errors (raw),17,17,PASS
+A,EC-1 ledger rows sourced from text,17,17,PASS
+A,no Turner error text in spring / postseason,0,0,PASS
+B,client literal string,17,17,PASS
+B,loose filter = 19,19,19,PASS
+B,the 2 extras are charged to Bohm and Sosa,"['Alec Bohm', 'Edmundo Sosa']","['Alec Bohm', 'Edmundo Sosa']",PASS
+C,Miami: runner on 1st before pitch 1,True,True,PASS
+C,Miami: bases empty before pitch 2,True,True,PASS
+C,Miami: one run scored on pitch 1,1,1,PASS
+C,Miami: Turner at SS,607208,607208,PASS
+C,GS-1 big moves with Turner at SS 2026,6,6,PASS
+D,17 + 1 + 1 + unaccounted = 21,21,21,PASS
+D,found through 7/20,14,14,PASS
+D,found 7/21-8/24,4,4,PASS
+D,found after 8/24,1,1,PASS
+E,Turner 2026 SS-credited balls,463,463,PASS
+E,per 100 (17),3.67,3.67,PASS
+E,per 100 (official 21),4.54,4.54,PASS
+E,rank at 21,5,5,PASS
+E,EC-1 2023 raw (terminal rows),23,23,PASS
+E,EC-1 2025 raw (terminal rows),8,8,PASS
+E,EC-2: 2021 des repeats per pitch (Gregorius every-pitch count > terminal count),True,True,PASS
+F,"XO-1 neighbor out frequency, 25 balls, max |diff|",0.0,0.0,PASS
+F,XO-2 2026 zone OAE,-18.24,-18.24,PASS
+F,XO-1 2026 OAE,10.08,10.08,PASS
+G,SH-1 LHB right-of-2B delta (pts),7.7,7.6,PASS
+H,CL-1 observed max 14-day,5,5,PASS
+H,"CL-1 p (different seed, ±0.02)",0.329,0.3388,PASS
+I,RV-1 runs error-to-end-of-inning,18,18,PASS
+J,report contains: 17 are named in the play text,True,True,PASS
+J,report contains: **3.7 per 100**,True,True,PASS
+J,report contains: **-18 outs against neighbor expectation**,True,True,PASS
+J,report contains: **34% of the time**,True,True,PASS
+J,report contains: **18 in all**,True,True,PASS
+J,report contains: **4.7 per 100**,True,True,PASS
+J,report contains: SH-1 CONFIRMED,True,True,PASS
+J,report contains: PARTLY,True,True,PASS
+J,report contains: 5th of 13,True,True,PASS
+J,report contains: not OAA,True,True,PASS
+J,report never calls XO a measure of OAA,False,False,PASS
+J,every carry-in id cited,True,True,PASS
+K,map ledger rows,19,19,PASS
+K,"map uses CDN pin, no inline plotly",True,True,PASS

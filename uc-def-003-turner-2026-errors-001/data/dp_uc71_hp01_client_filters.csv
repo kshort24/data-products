@@ -1,0 +1,5 @@
+filter,rows,ec1_rows,extra_rows,extra_detail
+literal_case_sensitive,17,17,0,
+literal_case_insensitive,17,17,0,
+error_and_shortstop_turner_anywhere,19,17,2,"2026-09-25: Chandler Simpson reaches on a throwing error by third baseman Edmundo Sosa. Chandler Simpson out at 2nd, second baseman Bryson Stott to shortstop Trea Turner. | 2026-05-20: Blake Dunn reaches on a missed catch error by first baseman Alec Bohm, assist to shortstop Trea Turner. Nathaniel Lowe to 3rd."
+error_and_turner_anywhere,19,17,2,"2026-09-25: Chandler Simpson reaches on a throwing error by third baseman Edmundo Sosa. Chandler Simpson out at 2nd, second baseman Bryson Stott to shortstop Trea Turner. | 2026-05-20: Blake Dunn reaches on a missed catch error by first baseman Alec Bohm, assist to shortstop Trea Turner. Nathaniel Lowe to 3rd."

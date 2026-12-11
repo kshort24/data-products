@@ -1,0 +1,9 @@
+figure,V1,V2,V3,V4,V5,V6,V7,source
+f1_ledger_timeline,PASS,PASS,N-A,N-A,PASS,PASS,PASS,error_ledger;rc1_reconciliation
+f2_field_map,PASS,PASS,N-A,N-A,PASS,PASS,PASS,ss_balls_2026;error_ledger
+f3_error_rate_pool,PASS,PASS,N-A,N-A,PASS,PASS,PASS,er1_pool
+f4_expected_outs,PASS,PASS,N-A,N-A,PASS,PASS,PASS,xo1_by_season
+f5_routine_errors,PASS,PASS,PASS,N-A,PASS,PASS,PASS,xo1_subject_zone_balls;headlines:xo1_routine_error_rate_by_year
+f6_shift_bend,PASS,PASS,N-A,N-A,PASS,PASS,PASS,sh1_shift_bend
+f7_cluster,PASS,PASS,N-A,N-A,PASS,PASS,PASS,cl1_sim_distribution;cl1_by_month
+f8_run_cost,PASS,PASS,N-A,N-A,PASS,PASS,PASS,error_ledger

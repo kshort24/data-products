@@ -1,0 +1,8 @@
+game_pk,game_date,home_team,away_team,inning,at_bat_number,pitch_number,description,pitcher,moves,runs,outs_added,outs_before,big,ss_id,subject_at_ss
+822717,2026-06-25,WSH,PHI,3,26,3,called_strike,"Sánchez, Cristopher",1->3,0,0,1,True,607208,True
+823444,2026-06-29,PHI,PIT,5,38,3,called_strike,"Nola, Aaron",1->3,0,0,1,True,607208,True
+823477,2026-04-15,PHI,CHC,3,20,5,ball,"Luzardo, Jesús",1->3;2->H,1,0,1,True,607208,True
+823480,2026-04-11,PHI,AZ,7,56,2,ball,"Alvarado, José",1->3,0,0,2,True,607208,True
+823837,2026-07-29,MIA,PHI,7,58,2,ball,"Luzardo, Jesús",1->3,0,0,1,True,624641,False
+823839,2026-07-27,MIA,PHI,1,8,1,called_strike,"Wheeler, Zack",1->H,1,0,1,True,607208,True
+824764,2026-05-12,BOS,PHI,8,60,2,called_strike,"Alvarado, José",1->3,0,0,2,True,607208,True

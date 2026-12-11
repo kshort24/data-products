@@ -1,0 +1,91 @@
+{
+ "f1_ledger_timeline": {
+  "spec": {
+   "discrete": true,
+   "cumulative": true,
+   "context": true,
+   "time_axis": true
+  },
+  "source": [
+   "error_ledger",
+   "rc1_reconciliation"
+  ],
+  "title": "Nineteen of the 21 errors can be found"
+ },
+ "f2_field_map": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "ss_balls_2026",
+   "error_ledger"
+  ],
+  "title": "Where the batted-ball errors happened"
+ },
+ "f3_error_rate_pool": {
+  "spec": {
+   "discrete": true,
+   "context": true,
+   "time_axis": true
+  },
+  "source": [
+   "er1_pool"
+  ],
+  "title": "By rate, 2026 was not his worst Phillies season"
+ },
+ "f4_expected_outs": {
+  "spec": {
+   "discrete": true,
+   "context": false
+  },
+  "source": [
+   "xo1_by_season"
+  ],
+  "title": "The range picture got worse too"
+ },
+ "f5_routine_errors": {
+  "spec": {
+   "discrete": true,
+   "context": true,
+   "distribution": true
+  },
+  "source": [
+   "xo1_subject_zone_balls",
+   "headlines:xo1_routine_error_rate_by_year"
+  ],
+  "title": "The errors came on the plays that are usually outs"
+ },
+ "f6_shift_bend": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "sh1_shift_bend"
+  ],
+  "title": "The shift bent the old comparison pool, for lefties only"
+ },
+ "f7_cluster": {
+  "spec": {
+   "discrete": true,
+   "context": true,
+   "time_axis": null
+  },
+  "source": [
+   "cl1_sim_distribution",
+   "cl1_by_month"
+  ],
+  "title": "July felt like a slump; the arithmetic says bad season"
+ },
+ "f8_run_cost": {
+  "spec": {
+   "discrete": true,
+   "context": false
+  },
+  "source": [
+   "error_ledger"
+  ],
+  "title": "Six errors were followed by runs: 18 in all"
+ }
+}

@@ -1,0 +1,16 @@
+rule,dimension,value,status,note
+EN-1 entity lock by MLBAM id,validity,607208,PASS,fielder_6 == 607208; name used only for the client's string
+EN-2 house key unique (2026 R pitching),uniqueness,0,PASS,
+GT-1 regular season only,validity,R,PASS,spring/postseason hold no Turner error text
+AN-1 anchor,timeliness,2026-10-01,PASS,house log ends 2026-10-01 (K58 anchor)
+EC-1 subject name cross-check,consistency,17/17,PASS,
+EC-1 all-years name cross-check,consistency,0.938,WARN,"mismatches are spelling forms (accents, Jr., initials) of the same fielder_6; counts use the id"
+EC-2 des repeated on every pitch before 2026,consistency,2015-25 every pitch; 2026 terminal only,WARN,found in build: an unrestricted des count read Gregorius 2021 as 54; EC-1 reads the terminal row only
+RC-1 official vs found,completeness,19/21,WARN,"2 unaccounted, bounded by CI-2/CI-3"
+XO-1 no-estimate share (<10 neighbors),completeness,0.142,WARN,excluded from both sides of OAE
+"CDE completeness, subject zone grounders (EV/LA/dist)",completeness,0.993,PASS,
+IX-1 notebook segments pinned,lineage,"find_similar_hits, defensive_metrics",PASS,dp_uc71_pins.json
+IX-2 OUTS_SS literal in notebook cell 109,lineage,True,PASS,
+HP-04 notebook reproduction,consistency,sign and order match; levels differ,WARN,"game_type, neighbor floor, opponent files (report §5)"
+ER-1 text count vs reported official (2024),accuracy,17 vs 13 (one source),WARN,scoring changes; ranks are text-scored
+BID G-1 spring-training row,accuracy,BID said 1; build finds 0,WARN,the T0 probe's spring row was Turner batting; corrected in 07 §6

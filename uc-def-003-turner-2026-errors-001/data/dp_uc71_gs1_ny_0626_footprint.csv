@@ -1,0 +1,2 @@
+game_pk,game_date,home_team,away_team,inning,at_bat_number,pitch_number,description,pitcher,moves,runs,outs_added,outs_before,big,ss_id,subject_at_ss
+823610,2026-06-26,NYM,PHI,2,16,3,swinging_strike,"Wheeler, Zack",1->2,0,0,1,False,607208,True
