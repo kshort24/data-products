@@ -1,0 +1,26 @@
+game_date,game_year,game_pk,at_bat_number,inning,balls,strikes,description,in_play,result,is_hit,des
+2018-04-24,2018,529745,59,7,0,0,missed_bunt,False,missed_bunt,False,Scott Kingery strikes out swinging.
+2018-04-27,2018,529786,32,4,1,1,missed_bunt,False,missed_bunt,False,Scott Kingery flies out to center fielder Ender Inciarte.
+2018-05-21,2018,530108,52,7,0,0,hit_into_play,True,single,True,Scott Kingery singles on a bunt ground ball to pitcher Shane Carle.
+2018-05-26,2018,530182,50,7,0,0,hit_into_play,True,single,True,Scott Kingery singles on a bunt ground ball to pitcher Jaime Garcia.   Maikel Franco to 2nd.
+2018-05-27,2018,530197,52,6,0,0,foul_bunt,False,foul_bunt,False,Scott Kingery pops out to second baseman Devon Travis.
+2018-06-01,2018,530264,45,6,0,0,foul_bunt,False,foul_bunt,False,Scott Kingery flies out to center fielder Gorkys Hernandez.   Cesar Hernandez to 2nd.
+2018-06-05,2018,530315,19,3,2,1,hit_into_play,True,single,True,Scott Kingery singles on a bunt ground ball to pitcher Kyle Hendricks.   Cesar Hernandez to 3rd.    Odubel Herrera to 2nd.
+2018-06-06,2018,530330,20,3,0,1,foul_bunt,False,foul_bunt,False,Scott Kingery strikes out swinging.
+2018-06-07,2018,530341,36,5,0,0,foul_bunt,False,foul_bunt,False,"Scott Kingery grounds out, shortstop Javier Baez to first baseman Anthony Rizzo.   Odubel Herrera to 3rd."
+2018-06-23,2018,530552,29,4,0,0,foul_bunt,False,foul_bunt,False,Scott Kingery strikes out swinging.
+2018-07-03,2018,530679,31,4,0,0,foul_bunt,False,foul_bunt,False,Scott Kingery flies out to center fielder Adam Jones.
+2018-07-09,2018,529466,28,5,2,1,foul_bunt,False,foul_bunt,False,Scott Kingery flies out to right fielder Kevin Kaczmarski.
+2018-07-09,2018,530769,75,10,0,0,hit_into_play,True,single,True,Scott Kingery singles on a bunt ground ball to pitcher Tim Peterson.   Nick Williams to 2nd.
+2018-07-12,2018,530034,56,7,0,0,foul_bunt,False,foul_bunt,False,"Scott Kingery grounds into a force out, first baseman Trey Mancini to shortstop Manny Machado.   Nick Williams to 3rd.    Maikel Franco out at 2nd.    Scott Kingery to 1st."
+2018-07-13,2018,530820,59,9,0,0,foul_bunt,False,foul_bunt,False,"Scott Kingery grounds out, pitcher Brad Ziegler to first baseman Justin Bour."
+2018-07-14,2018,530835,14,2,0,0,missed_bunt,False,missed_bunt,False,Scott Kingery flies out to right fielder Brian Anderson.
+2018-07-22,2018,530885,49,7,0,1,foul_bunt,False,foul_bunt,False,Scott Kingery singles on a line drive to center fielder Travis Jankowski.
+2018-07-26,2018,530953,41,5,0,0,missed_bunt,False,missed_bunt,False,"Scott Kingery grounds into a force out, shortstop Jose Peraza to second baseman Scooter Gennett.   Nick Williams out at 2nd.    Scott Kingery to 1st."
+2018-09-29,2018,531809,51,7,0,0,hit_into_play,True,single,True,Scott Kingery singles on a bunt ground ball to pitcher Jonny Venters.   Jose Bautista to 2nd.
+2019-07-05,2019,566030,69,9,0,0,foul_bunt,False,foul_bunt,False,Scott Kingery strikes out swinging.  Sean Rodriguez steals (1) 2nd base.
+2019-07-05,2019,566030,69,9,0,1,missed_bunt,False,missed_bunt,False,Scott Kingery strikes out swinging.  Sean Rodriguez steals (1) 2nd base.
+2019-07-28,2019,567112,19,3,0,0,foul_bunt,False,foul_bunt,False,Scott Kingery lines out to right fielder Ronald Acuna.
+2019-09-08,2019,566056,50,6,0,0,hit_into_play,True,sac_bunt,False,"Scott Kingery out on a sacrifice bunt, third baseman Jeff McNeil to first baseman Pete Alonso.   Rhys Hoskins to 3rd."
+2020-09-19,2020,631123,35,5,0,0,hit_into_play,True,sac_bunt,False,"Scott Kingery out on a sacrifice bunt, pitcher Hyun Jin Ryu to first baseman Travis Shaw.   Jay Bruce to 3rd."
+2021-05-08,2021,634199,51,7,1,0,foul_bunt,False,foul_bunt,False,Scott Kingery strikes out swinging.

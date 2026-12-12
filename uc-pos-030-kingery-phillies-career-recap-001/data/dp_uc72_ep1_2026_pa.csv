@@ -1,0 +1,5 @@
+game_date,game_pk,at_bat_number,inning,home_team,away_team,player_name,balls,strikes,pitch_name,release_speed,events,launch_speed,launch_angle,hit_distance_sc,des
+2026-04-13,823481,64,7,PHI,CHC,"Johnson, Seth",0,0,4-Seam Fastball,96.7,force_out,64.1,-22.0,4.0,"Scott Kingery grounds into a force out, pitcher Seth Johnson to shortstop Trea Turner. Matt Shaw out at 2nd. Scott Kingery to 1st."
+2026-04-13,823481,79,8,PHI,CHC,"Johnson, Seth",0,1,4-Seam Fastball,96.1,field_out,90.7,68.0,149.0,Scott Kingery pops out to third baseman Alec Bohm in foul territory.
+2026-04-21,824690,57,6,CHC,PHI,"Banks, Tanner",3,1,4-Seam Fastball,90.2,field_out,84.7,39.0,293.0,Scott Kingery flies out to right fielder Adolis García.
+2026-04-21,824690,75,8,CHC,PHI,"Alvarado, José",2,2,Cutter,88.1,single,69.0,39.0,226.0,Scott Kingery singles on a fly ball to left fielder Felix Reyes. Michael Busch to 2nd.

@@ -1,0 +1,58 @@
+family,check,status,detail
+A,2018 PA/AB/H/HR/2B = season panel,PASS,"raw {'pa': 483, 'ab': 452, 'h': 102, 'hr': 8, 'b2': 23} vs {'pa': 483, 'ab': 452, 'h': 102, 'hr': 8, 'b2': 23}"
+A,2018 AB/H/HR/2B = CI-1 (B-Ref),PASS,"{'pa': 483, 'ab': 452, 'h': 102, 'hr': 8, 'b2': 23}"
+A,2018 house wOBA from raw events,PASS,raw 0.2626 vs 0.2626
+A,2019 PA/AB/H/HR/2B = season panel,PASS,"raw {'pa': 499, 'ab': 458, 'h': 118, 'hr': 19, 'b2': 34} vs {'pa': 499, 'ab': 458, 'h': 118, 'hr': 19, 'b2': 34}"
+A,2019 AB/H/HR/2B = CI-1 (B-Ref),PASS,"{'pa': 499, 'ab': 458, 'h': 118, 'hr': 19, 'b2': 34}"
+A,2019 house wOBA from raw events,PASS,raw 0.3289 vs 0.3289
+A,2020 PA/AB/H/HR/2B = season panel,PASS,"raw {'pa': 124, 'ab': 113, 'h': 18, 'hr': 3, 'b2': 5} vs {'pa': 124, 'ab': 113, 'h': 18, 'hr': 3, 'b2': 5}"
+A,2020 AB/H/HR/2B = CI-1 (B-Ref),PASS,"{'pa': 124, 'ab': 113, 'h': 18, 'hr': 3, 'b2': 5}"
+A,2020 house wOBA from raw events,PASS,raw 0.2274 vs 0.2274
+A,2021 PA/AB/H/HR/2B = season panel,PASS,"raw {'pa': 19, 'ab': 19, 'h': 1, 'hr': 0, 'b2': 0} vs {'pa': 19, 'ab': 19, 'h': 1, 'hr': 0, 'b2': 0}"
+A,2021 AB/H/HR/2B = CI-1 (B-Ref),PASS,"{'pa': 19, 'ab': 19, 'h': 1, 'hr': 0, 'b2': 0}"
+A,2021 house wOBA from raw events,PASS,raw 0.0463 vs 0.0463
+A,career PA and HR,PASS,1125 PA
+A,career wOBA (PW-1 pooled) from raw,PASS,raw 0.2845
+B,Fried id by des name-parse,PASS,608331
+B,"15 PA, 6 H, 2 HR, 0 BB",PASS,"{'strikeout': 5, 'field_out': 4, 'single': 4, 'home_run': 2}"
+B,wOBA vs Fried from raw,PASS,0.4931
+B,one HR off Fried is inside-the-park,PASS,
+B,rank among Phillies >= 10 PA vs Fried,PASS,15 hitters
+B,longest/hardest Phillies HR came off Fried,PASS,437.0
+C,"1H 2019 PA 218, HR 11",PASS,218
+C,1H 2019 wOBA from raw,PASS,0.3691
+C,Realmuto 1H PA and wOBA from raw,PASS,337 PA 0.3236
+C,1H rank = pool order,PASS,"{'value': 0.369115, 'rank': 10, 'percentile': 90, 'n': 106}"
+C,pool excludes 2020 and < 150 PA,PASS,
+D,"3 OF assists, dates",PASS,"['2018-04-11', '2019-07-31', '2021-05-16']"
+D,2 of 3 are caught line drives doubling off a runner,PASS,
+D,fielder id on the named position = 664068 on every assist row,PASS,
+E,"2018: 19 attempt pitches, 5 in play, 5 hits",PASS,19
+E,2018 has the most attempts of his 4 seasons,PASS,"{np.int64(2018): 19, np.int64(2019): 4, np.int64(2020): 1, np.int64(2021): 1}"
+F,"HR 4/9, grand slam 4/10",PASS,
+F,4/11 12th-inning sac fly ended the game (walk-off),PASS,
+F,season wOBA through the series from raw,PASS,0.3348 (40 PA)
+G,"2026: 4 PA, 1 hit, all Phillies-pitching rows",PASS,
+G,the hit came off José Alvarado (player_name = Phillies pitcher on these rows),PASS,
+H,one deciding PA per win,PASS,927 / 927
+H,Kingery 8 deciding runs 2018-21,PASS,
+I,"every moment is a real play (game_pk, at-bat) with matching date",PASS,55 moments
+I,"every HR, assist, bunt in play, GW-1 play and the 2026 hit has a slot",PASS,"{'hr': 30, 'gw': 8, 'bu': 7, 'fr': 4, 'oa': 3, 'm0': 1, 'pi': 1, 'ep': 1}"
+I,clip slots unique and namespaced,PASS,
+I,clip README lists every slot,PASS,
+J,report states '6-for-15',PASS,
+J,report states '.369',PASS,
+J,report states 'rank 10 of 106',PASS,
+J,report states 'Realmuto',PASS,
+J,report states '12th-inning sac fly',PASS,
+J,report states 'José Alvarado',PASS,
+J,report states 'inside the park',PASS,
+J,report states 'Phillies-frame',PASS,
+J,no MLB-wide rank claimed,PASS,
+J,every carry-in cited in the report,PASS,
+J,no health inference (only the caveat that says none is made),PASS,"['9. No injury, illness or health inference is made. Absences appear only as carry-in dates.']"
+J,"dashboard: plotly from the pinned CDN, never inlined",PASS,
+J,dashboard: a clip card for every moment in the reel,PASS,
+J,PDF exists and is newer than the report,PASS,
+K,D-1 reproduced: 2018 bunt-inflated Statcast numerator,PASS,"{'cm_metrics_woba': 0.2743670886075949, 'woba_sc': 0.2622362869198312, 'woba': 0.2625983436853002, 'null_denom_pa': 9.0}"
+K,PO-1 2018 games at SS from raw,PASS,

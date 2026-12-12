@@ -1,0 +1,474 @@
+{
+ "excluded_non_regular": {},
+ "ib1": {
+  "intent_walk_rows_2018_25": 0,
+  "pa_gap": {
+   "2018": 1,
+   "2019": 1,
+   "2020": 0,
+   "2021": 0
+  }
+ },
+ "career": {
+  "pa": 1125,
+  "woba": 0.284487,
+  "xwoba": 0.286372,
+  "ba": 0.229367,
+  "obp": 0.278718,
+  "slg": 0.386756,
+  "hr": 30,
+  "games_appeared": 324,
+  "games_with_pa": 309
+ },
+ "kp1": {
+  "2018": {
+   "woba": {
+    "value": 0.262598,
+    "rank": 179,
+    "percentile": 18,
+    "n": 220
+   },
+   "xwoba": {
+    "value": 0.265903,
+    "rank": 178,
+    "percentile": 19,
+    "n": 220
+   },
+   "krate": {
+    "value": 0.26087,
+    "rank": 147,
+    "percentile": 33,
+    "n": 220
+   },
+   "hard_hit_rate": {
+    "value": 0.311178,
+    "rank": 148,
+    "percentile": 32,
+    "n": 220
+   }
+  },
+  "2019": {
+   "woba": {
+    "value": 0.328894,
+    "rank": 71,
+    "percentile": 67,
+    "n": 220
+   },
+   "xwoba": {
+    "value": 0.312452,
+    "rank": 86,
+    "percentile": 60,
+    "n": 220
+   },
+   "krate": {
+    "value": 0.294589,
+    "rank": 176,
+    "percentile": 20,
+    "n": 220
+   },
+   "hard_hit_rate": {
+    "value": 0.388535,
+    "rank": 91,
+    "percentile": 58,
+    "n": 220
+   }
+  }
+ },
+ "kp1_pool_def": "Phillies hitter-seasons 2015-26, regular season, >= 50 PA (K54 hitter_seasons), n = 220",
+ "d1": [
+  {
+   "game_year": 2018,
+   "cm_metrics_woba": 0.27436708860759496,
+   "woba_sc": 0.2622362869198312,
+   "woba": 0.2625983436853002,
+   "null_denom_pa": 9
+  },
+  {
+   "game_year": 2019,
+   "cm_metrics_woba": 0.3453815261044177,
+   "woba_sc": 0.3449799196787149,
+   "woba": 0.32889357429718874,
+   "null_denom_pa": 1
+  },
+  {
+   "game_year": 2020,
+   "cm_metrics_woba": 0.2676470588235294,
+   "woba_sc": 0.26596638655462185,
+   "woba": 0.22744715447154473,
+   "null_denom_pa": 4
+  },
+  {
+   "game_year": 2021,
+   "cm_metrics_woba": NaN,
+   "woba_sc": 0.04736842105263158,
+   "woba": 0.04626315789473684,
+   "null_denom_pa": 0
+  }
+ ],
+ "rs1": {
+  "games": [
+   "2018-04-09",
+   "2018-04-10",
+   "2018-04-11"
+  ],
+  "pa": 14,
+  "hr": 2,
+  "grand_slam": 1,
+  "oa": 1,
+  "woba_end_series": 0.334825,
+  "pa_end_series": 41,
+  "woba_before": 0.2985,
+  "pa_before": 27,
+  "woba_end_april": 0.285546,
+  "pa_end_april": 98,
+  "season_end": 0.262598,
+  "cum_floor_note": "cumulative values print from the 25th wOBA-denominator PA (house noise floor)",
+  "peak_april": 0.382657,
+  "peak_pa": 36,
+  "woba_thru_series": 0.334825,
+  "pa_thru_series": 40,
+  "passes": false
+ },
+ "as1": {
+  "first_half": {
+   "pa": 218,
+   "ba": 0.292079,
+   "obp": 0.344037,
+   "slg": 0.544554,
+   "woba": 0.369115,
+   "xwoba": 0.341339,
+   "hr": 11,
+   "krate": 0.279817,
+   "hard_hit": 0.432624
+  },
+  "second_half": {
+   "pa": 281,
+   "woba": 0.297579,
+   "xwoba": 0.289961,
+   "hr": 8
+  },
+  "rank_woba": {
+   "value": 0.369115,
+   "rank": 10,
+   "percentile": 90,
+   "n": 106
+  },
+  "rank_xwoba": {
+   "value": 0.341339,
+   "rank": 31,
+   "percentile": 70,
+   "n": 106
+  },
+  "pool": "Phillies first halves 2015-26 (2020 excluded), >= 150 PA, n = 106",
+  "beats_realmuto": {
+   "roster_reveal": {
+    "woba": true,
+    "xwoba": true
+   },
+   "first_half": {
+    "woba": true,
+    "xwoba": false
+   }
+  },
+  "awesome": true,
+  "allstar_verdict": "PARTLY",
+  "realmuto_id": 592663,
+  "harper_id": 547180,
+  "asg": "2019-07-09",
+  "roster_reveal": "2019-06-30"
+ },
+ "fr1": {
+  "fried_id": 608331,
+  "pa": 15,
+  "ab": 15,
+  "hits": 6,
+  "hr": 2,
+  "k": 5,
+  "ba": 0.4,
+  "obp": 0.4,
+  "slg": 0.8,
+  "woba": 0.493067,
+  "xwoba": 0.468333,
+  "rank": 3,
+  "n_pool": 15,
+  "pool": "Phillies hitters vs Fried 2017-26, regular season, >= 10 PA (n = 15)",
+  "career_woba": 0.284487,
+  "lift": 0.20858,
+  "all_phillies_woba": 0.332255,
+  "all_phillies_pa": 429,
+  "conditions": {
+   "a": true,
+   "b": true,
+   "c": true
+  },
+  "verdict": "CONFIRMED",
+  "games": 8,
+  "itp": true
+ },
+ "oa1": {
+  "n": 3,
+  "double_offs": 2,
+  "throw_outs": 1,
+  "of_games": 92,
+  "per_100": 3.26087,
+  "few": true,
+  "silly": true,
+  "pool_double_off_share": 0.181818,
+  "pool": "Phillies outfielders 2018-21 with >= 20 OF games (n = 16)",
+  "oa_rows_checked": 81
+ },
+ "bu1": {
+  "by_season": {
+   "2018": {
+    "attempts": 19,
+    "in_play": 5,
+    "hits": 5
+   },
+   "2019": {
+    "attempts": 4,
+    "in_play": 1,
+    "hits": 0
+   },
+   "2020": {
+    "attempts": 1,
+    "in_play": 1,
+    "hits": 0
+   },
+   "2021": {
+    "attempts": 1,
+    "in_play": 0,
+    "hits": 0
+   }
+  },
+  "rank_bunt_hits_2018": 2,
+  "team_bunt_hits_2018": 17,
+  "passes": true
+ },
+ "po1": {
+  "by_year": {
+   "2018": {
+    "2B": 4,
+    "3B": 10,
+    "SS": 119,
+    "LF": 4,
+    "CF": 1,
+    "RF": 3
+   },
+   "2019": {
+    "2B": 10,
+    "3B": 41,
+    "SS": 18,
+    "LF": 10,
+    "CF": 65,
+    "RF": 1
+   },
+   "2020": {
+    "2B": 29,
+    "SS": 1,
+    "CF": 9
+   },
+   "2021": {
+    "2B": 4,
+    "3B": 1,
+    "LF": 1,
+    "CF": 1,
+    "RF": 5
+   }
+  },
+  "positions": [
+   "2B",
+   "3B",
+   "CF",
+   "LF",
+   "RF",
+   "SS"
+  ],
+  "n_positions": 6,
+  "pitching": {
+   "games": 1,
+   "pitches": 16,
+   "batters": 8,
+   "date": "2018-08-16",
+   "max_velo": null
+  }
+ },
+ "gw1": {
+  "career": 8,
+  "by_year": {
+   "2018": 2,
+   "2019": 5,
+   "2020": 1
+  },
+  "mechanism": {
+   "home run": 4,
+   "sac fly": 2,
+   "base hit": 2
+  },
+  "rank": 11,
+  "n": 15,
+  "per_600": 4.266667,
+  "rank_per_600": 14,
+  "pool": "Phillies hitters 2018-21, regular season, >= 500 PA (n = 15)"
+ },
+ "ep1": {
+  "pa": 4,
+  "hits": 1,
+  "games": 2,
+  "all_vs_phi": true,
+  "ci_pa": 4,
+  "ci_hits": 1,
+  "hit_date": "2026-04-21",
+  "hit_pitcher": "Alvarado, Jos\u00e9",
+  "hit_des": "Scott Kingery singles on a fly ball to left fielder Felix Reyes. Michael Busch to 2nd.",
+  "passes": true
+ },
+ "ml1": {
+  "n": 55,
+  "featured": 16,
+  "plays": 51,
+  "by_chapter": {
+   "Every home run": 26,
+   "Deciding runs": 8,
+   "The bunts": 7,
+   "Max Fried": 6,
+   "The arrival": 3,
+   "The glove": 3,
+   "The utility man": 1,
+   "Epilogue 2026": 1
+  }
+ },
+ "hr": {
+  "n": 30,
+  "longest": 437.0,
+  "hardest": 111.4,
+  "longest_date": "2019-06-14",
+  "hardest_date": "2019-06-14"
+ },
+ "season_panel": {
+  "2018": {
+   "plate_apps": 483,
+   "games_with_pa": 137,
+   "ba": 0.225664,
+   "obp": 0.26501,
+   "slg": 0.338496,
+   "ops": 0.603506,
+   "woba": 0.262598,
+   "xwoba": 0.265903,
+   "woba_sc": 0.262236,
+   "luck_gap": -0.003667,
+   "krate": 0.26087,
+   "bbrate": 0.047619,
+   "whiff_rate": 0.290387,
+   "chase_rate": 0.366446,
+   "hard_hit_rate": 0.311178,
+   "barrel_rate": 0.05136,
+   "ld_rate": 0.265861,
+   "gb_rate": 0.362538,
+   "fb_rate": 0.293051,
+   "hrs": 8,
+   "doubles": 23,
+   "triples": 2,
+   "hits": 102,
+   "at_bats": 452,
+   "ev_mean": 86.171118,
+   "ev_p90": 101.9
+  },
+  "2019": {
+   "plate_apps": 499,
+   "games_with_pa": 125,
+   "ba": 0.257642,
+   "obp": 0.313253,
+   "slg": 0.473799,
+   "ops": 0.787052,
+   "woba": 0.328894,
+   "xwoba": 0.312452,
+   "woba_sc": 0.34498,
+   "luck_gap": 0.032528,
+   "krate": 0.294589,
+   "bbrate": 0.066132,
+   "whiff_rate": 0.318637,
+   "chase_rate": 0.311713,
+   "hard_hit_rate": 0.388535,
+   "barrel_rate": 0.079618,
+   "ld_rate": 0.308917,
+   "gb_rate": 0.350318,
+   "fb_rate": 0.251592,
+   "hrs": 19,
+   "doubles": 34,
+   "triples": 4,
+   "hits": 118,
+   "at_bats": 458,
+   "ev_mean": 88.359744,
+   "ev_p90": 103.58
+  },
+  "2020": {
+   "plate_apps": 124,
+   "games_with_pa": 36,
+   "ba": 0.159292,
+   "obp": 0.227642,
+   "slg": 0.283186,
+   "ops": 0.510828,
+   "woba": 0.227447,
+   "xwoba": 0.296958,
+   "woba_sc": 0.265966,
+   "luck_gap": -0.030992,
+   "krate": 0.282258,
+   "bbrate": 0.072581,
+   "whiff_rate": 0.315353,
+   "chase_rate": 0.317597,
+   "hard_hit_rate": 0.316456,
+   "barrel_rate": 0.101266,
+   "ld_rate": 0.202532,
+   "gb_rate": 0.392405,
+   "fb_rate": 0.303797,
+   "hrs": 3,
+   "doubles": 5,
+   "triples": 0,
+   "hits": 18,
+   "at_bats": 113,
+   "ev_mean": 84.442667,
+   "ev_p90": 101.8
+  },
+  "2021": {
+   "plate_apps": 19,
+   "games_with_pa": 11,
+   "ba": 0.052632,
+   "obp": 0.052632,
+   "slg": 0.052632,
+   "ops": 0.105263,
+   "woba": 0.046263,
+   "xwoba": 0.054632,
+   "woba_sc": 0.047368,
+   "luck_gap": -0.007263,
+   "krate": 0.631579,
+   "bbrate": 0.0,
+   "whiff_rate": 0.590909,
+   "chase_rate": 0.432432,
+   "hard_hit_rate": 0.0,
+   "barrel_rate": 0.0,
+   "ld_rate": 0.142857,
+   "gb_rate": 0.285714,
+   "fb_rate": 0.571429,
+   "hrs": 0,
+   "doubles": 0,
+   "triples": 0,
+   "hits": 1,
+   "at_bats": 19,
+   "ev_mean": 72.514286,
+   "ev_p90": 84.98
+  }
+ },
+ "_meta": {
+  "uc": "dp_uc72",
+  "version": "1.0.0",
+  "anchor": "2026-10-01",
+  "career": [
+   2018,
+   2019,
+   2020,
+   2021
+  ],
+  "epilogue": 2026,
+  "subject": 664068
+ }
+}

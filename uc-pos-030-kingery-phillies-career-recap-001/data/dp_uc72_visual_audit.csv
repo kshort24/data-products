@@ -1,0 +1,9 @@
+figure,V1,V2,V3,V4,V5,V6,V7,source
+f1_cumulative_woba,PASS,PASS,N-A,N-A,PASS,PASS,PASS,cu1_cumulative_woba;headlines.rs1;headlines.as1
+f2_career_woba,PASS,PASS,PASS,N-A,PASS,PASS,PASS,season_panel;hitter_pool_kp1;headlines.kp1
+f3_first_half_2019,PASS,PASS,PASS,N-A,PASS,PASS,PASS,as1_first_half_pool;as1_vs_realmuto;headlines.as1
+f4_fried,PASS,PASS,N-A,N-A,PASS,PASS,PASS,fr1_phillies_vs_fried;headlines.fr1
+f5_positions,PASS,PASS,N-A,N-A,PASS,PASS,PASS,po1_positions;headlines.po1
+f6_of_assists,PASS,PASS,N-A,N-A,PASS,PASS,PASS,oa1_kingery;oa1_all_phillies_of_assists;field_outline.json
+f7_bunts,PASS,PASS,N-A,N-A,PASS,PASS,PASS,bu1_by_season;bu1_phillies_2018;headlines.bu1
+f8_home_runs,PASS,PASS,N-A,N-A,PASS,PASS,PASS,hr_spray;field_outline.json;headlines.hr

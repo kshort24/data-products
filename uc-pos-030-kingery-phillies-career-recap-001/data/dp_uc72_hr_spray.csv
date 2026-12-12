@@ -1,0 +1,31 @@
+hr_no,game_date,game_year,game_pk,at_bat_number,opp,inning,launch_speed,launch_angle,hit_distance_sc,loc_x,loc_y,tag,off_fried,pitch_name,release_speed,des
+1,2018-04-09,2018,529549,16,CIN,2,107.3,19.0,371.0,-177.89142888,347.49723004000003,home run,False,Sinker,92.7,Scott Kingery homers (1) on a line drive to left center field.
+2,2018-04-10,2018,529562,62,CIN,8,103.1,29.0,374.0,-224.08629909,300.27913472000006,grand slam,False,Slider,87.0,Scott Kingery hits a grand slam (2) to left field.   Carlos Santana scores.    Odubel Herrera scores.    Nick Williams scores.
+3,2018-08-16,2018,529994,17,NYM,2,94.4,36.0,358.0,-254.35878832000003,280.53837711000006,home run,False,Changeup,85.9,Scott Kingery homers (6) on a fly ball to left field.
+4,2018-06-12,2018,530400,9,COL,1,106.2,19.0,401.0,-122.93675346000002,404.29870200000005,home run,False,4-Seam Fastball,97.0,Scott Kingery homers (3) on a line drive to left center field.   Rhys Hoskins scores.    Carlos Santana scores.
+5,2018-06-29,2018,530637,53,WSH,5,101.3,30.0,364.0,201.45056311999997,327.25733823,home run,False,Sinker,94.8,Scott Kingery homers (4) on a fly ball to right field.
+6,2018-07-25,2018,530936,34,LAD,5,95.1,25.0,354.0,210.80932936999997,308.83928625000004,home run,False,Slider,84.9,"Umpire reviewed (home run), call on the field was upheld: Scott Kingery homers (5) on a fly ball to right field."
+7,2018-08-24,2018,531335,51,TOR,7,104.2,29.0,396.0,79.3623378,409.88900504000003,home run,False,Sinker,90.6,Scott Kingery homers (7) on a fly ball to center field.
+8,2018-09-23,2018,531738,16,ATL,3,104.6,26.0,405.0,-197.28279255000004,379.7412993600001,home run,False,Cutter,89.0,Scott Kingery homers (8) on a fly ball to left center field.
+9,2019-08-05,2019,564885,10,AZ,2,104.6,25.0,378.0,-216.10015189000003,334.9689616200001,home run,False,4-Seam Fastball,91.8,Scott Kingery homers (14) on a fly ball to left field.
+10,2019-09-02,2019,565288,9,CIN,2,100.8,22.0,405.0,55.30406936000003,431.8509098400001,home run,False,Slider,89.3,Scott Kingery homers (16) on a fly ball to center field.   Cesar Hernandez scores.
+11,2019-09-03,2019,565289,68,CIN,9,99.4,25.0,356.0,229.60173199999997,322.9398274,home run,False,4-Seam Fastball,96.0,Scott Kingery homers (17) on a fly ball to right field.
+12,2019-06-19,2019,565929,3,WSH,1,103.5,37.0,387.0,-196.10982718000002,358.17870192000004,home run,False,Slider,83.0,Scott Kingery homers (9) on a fly ball to left center field.
+13,2019-07-05,2019,566030,1,NYM,1,105.8,32.0,433.0,-171.70216480000005,423.98954619000006,home run,False,4-Seam Fastball,97.6,Scott Kingery homers (11) on a fly ball to left center field.
+14,2019-09-08,2019,566056,65,NYM,7,101.7,28.0,364.0,-213.90396141000005,317.7238750100001,home run,False,Slider,82.7,Scott Kingery homers (18) on a fly ball to left field.   Jean Segura scores.
+15,2019-06-04,2019,566307,28,SD,4,107.5,33.0,408.0,-197.55731636000002,383.1853253400001,home run,False,4-Seam Fastball,91.8,Scott Kingery homers (4) on a fly ball to left center field.
+16,2019-04-16,2019,567069,9,NYM,1,100.2,29.0,374.0,-232.62149391000003,319.02162393000003,home run,False,Changeup,83.1,Scott Kingery homers (1) on a fly ball to left field.   Bryce Harper scores.    J.T. Realmuto scores.
+17,2019-04-17,2019,567070,37,NYM,5,107.9,24.0,386.0,161.64461067,373.62690541000006,home run,False,Sinker,97.6,Scott Kingery homers (2) on a fly ball to right center field.
+18,2019-05-29,2019,567088,45,STL,5,104.8,33.0,394.0,-109.38525993,399.7066673600001,home run,False,4-Seam Fastball,92.0,Scott Kingery homers (3) on a fly ball to center field.   J.T. Realmuto scores.
+19,2019-06-10,2019,567093,37,AZ,4,97.4,36.0,354.0,262.64441604,291.31967583000005,home run,False,Slider,83.1,Scott Kingery homers (5) on a fly ball to right field.
+20,2019-06-10,2019,567093,74,AZ,8,102.9,26.0,406.0,121.83865822000003,411.46127777000004,home run,False,4-Seam Fastball,92.8,Scott Kingery homers (6) on a line drive to right center field.
+21,2019-06-11,2019,567094,14,AZ,2,107.1,20.0,363.0,-221.1164506,311.65939448000006,home run,False,Sinker,90.4,Scott Kingery homers (7) on a line drive to left field.   J.T. Realmuto scores.    Jay Bruce scores.
+22,2019-06-25,2019,567100,8,NYM,1,98.1,31.0,357.0,175.22106091,332.99738153000004,home run,False,4-Seam Fastball,93.1,Scott Kingery homers (10) on a fly ball to right center field.
+23,2019-07-15,2019,567106,20,LAD,3,103.4,30.0,415.0,-201.99961074,389.1250223200001,home run,False,4-Seam Fastball,90.6,Scott Kingery homers (12) on a fly ball to left center field.
+24,2019-07-16,2019,567107,5,LAD,1,97.8,31.0,414.0,-263.41807405000003,351.11595299000004,home run,False,4-Seam Fastball,96.1,Scott Kingery homers (13) on a fly ball to left field.
+25,2019-09-10,2019,567132,32,ATL,3,104.1,38.0,383.0,-1.9715800900000158,401.95277126,inside-the-park,True,4-Seam Fastball,94.6,Scott Kingery hits an inside-the-park home run (19) on a fly ball to center field.
+26,2019-06-14,2019,567202,28,ATL,4,111.4,26.0,437.0,-266.71235977000003,378.6432041200001,home run,True,4-Seam Fastball,92.6,Scott Kingery homers (8) on a fly ball to left field.
+27,2019-08-24,2019,567424,28,MIA,4,103.3,37.0,380.0,-145.42274917,372.32915649,home run,False,Cutter,85.5,Scott Kingery homers (15) on a fly ball to left center field.   Corey Dickerson scores.    Jean Segura scores.
+28,2020-09-22,2020,630896,32,WSH,4,102.0,27.0,399.0,-211.78264106,363.94370193000003,home run,False,Curveball,71.0,Scott Kingery homers (3) on a fly ball to left center field.
+29,2020-08-28,2020,631125,89,ATL,11,100.5,24.0,364.0,-232.27209997,305.44517369000005,home run,False,Cutter,93.1,Scott Kingery homers (1) on a line drive to left field.   J.T. Realmuto scores.    Didi Gregorius scores.
+30,2020-09-14,2020,631321,58,MIA,8,103.6,31.0,403.0,84.42854993,417.5008015900001,home run,False,4-Seam Fastball,92.7,Scott Kingery homers (2) on a fly ball to center field.

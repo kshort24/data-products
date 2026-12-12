@@ -1,0 +1,99 @@
+{
+ "f1_cumulative_woba": {
+  "spec": {
+   "discrete": false,
+   "cumulative": true,
+   "context": true
+  },
+  "source": [
+   "cu1_cumulative_woba",
+   "headlines.rs1",
+   "headlines.as1"
+  ],
+  "title": "Two arrivals: April 2018 and the first half of 2019"
+ },
+ "f2_career_woba": {
+  "spec": {
+   "discrete": true,
+   "context": true,
+   "distribution": true
+  },
+  "source": [
+   "season_panel",
+   "hitter_pool_kp1",
+   "headlines.kp1"
+  ],
+  "title": "The career in four seasons: one good one"
+ },
+ "f3_first_half_2019": {
+  "spec": {
+   "discrete": true,
+   "context": true,
+   "distribution": true
+  },
+  "source": [
+   "as1_first_half_pool",
+   "as1_vs_realmuto",
+   "headlines.as1"
+  ],
+  "title": "First half 2019: an All-Star line in half the playing time (PARTLY, Phillies frame)"
+ },
+ "f4_fried": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "fr1_phillies_vs_fried",
+   "headlines.fr1"
+  ],
+  "title": "He did crush Max Fried: 6-for-15, two homers, one inside the park"
+ },
+ "f5_positions": {
+  "spec": {
+   "discrete": true,
+   "context": false
+  },
+  "source": [
+   "po1_positions",
+   "headlines.po1"
+  ],
+  "title": "The utility man: 6 positions in the field, and one night on the mound"
+ },
+ "f6_of_assists": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "oa1_kingery",
+   "oa1_all_phillies_of_assists",
+   "field_outline.json"
+  ],
+  "title": "Three outfield assists, two of them silly: line drives caught, runners doubled off"
+ },
+ "f7_bunts": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "bu1_by_season",
+   "bu1_phillies_2018",
+   "headlines.bu1"
+  ],
+  "title": "2018, the bunting year: 5 for 5 on bunts in play"
+ },
+ "f8_home_runs": {
+  "spec": {
+   "discrete": true,
+   "context": true
+  },
+  "source": [
+   "hr_spray",
+   "field_outline.json",
+   "headlines.hr"
+  ],
+  "title": "All 30 Phillies home runs, and where they landed"
+ }
+}

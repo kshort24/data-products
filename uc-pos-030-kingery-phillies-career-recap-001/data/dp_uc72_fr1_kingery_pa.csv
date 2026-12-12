@@ -1,0 +1,16 @@
+game_date,game_pk,at_bat_number,inning,balls,strikes,pitch_name,release_speed,events,launch_speed,launch_angle,hit_distance_sc,estimated_woba_using_speedangle,des
+2018-04-27,529786,32,4,2,2,Changeup,83.7,field_out,101.0,26.0,385.0,1.151,Scott Kingery flies out to center fielder Ender Inciarte.
+2018-04-27,529786,47,6,0,2,4-Seam Fastball,93.4,strikeout,,,,,Scott Kingery strikes out on a foul tip.
+2018-09-23,531738,49,7,1,1,Changeup,85.4,single,91.7,3.0,65.0,0.382,Scott Kingery singles on a ground ball to center fielder Lane Adams.   Aaron Altherr to 2nd.
+2019-03-28,567059,69,8,3,2,4-Seam Fastball,95.2,field_out,92.9,-17.0,7.0,0.102,"Scott Kingery grounds out, shortstop Dansby Swanson to first baseman Freddie Freeman."
+2019-07-27,567111,5,1,0,0,4-Seam Fastball,92.0,field_out,82.9,-21.0,,0.066,"Scott Kingery grounds out, shortstop Johan Camargo to first baseman Freddie Freeman."
+2019-07-27,567111,21,2,1,2,Curveball,77.5,strikeout,,,,,"Scott Kingery strikes out swinging, catcher Tyler Flowers to first baseman Freddie Freeman."
+2019-07-27,567111,53,5,1,2,4-Seam Fastball,95.6,strikeout,,,,,Scott Kingery strikes out swinging.
+2019-09-10,567132,9,1,0,1,Slider,82.9,field_out,80.0,69.0,,0.0,Scott Kingery pops out to first baseman Freddie Freeman.
+2019-09-10,567132,32,3,2,1,4-Seam Fastball,94.6,home_run,104.1,38.0,383.0,1.083,Scott Kingery hits an inside-the-park home run (19) on a fly ball to center field.
+2019-06-14,567202,9,2,1,1,4-Seam Fastball,95.0,single,102.8,5.0,110.0,0.575,Scott Kingery singles on a sharp ground ball to center fielder Ronald Acuna.   Jay Bruce to 2nd.
+2019-06-14,567202,28,4,3,2,4-Seam Fastball,92.6,home_run,111.4,26.0,437.0,1.935,Scott Kingery homers (8) on a fly ball to left field.
+2020-08-21,630324,18,3,1,2,Slider,84.4,strikeout,,,,,Scott Kingery strikes out swinging.
+2020-08-21,630324,40,5,1,2,Slider,81.8,single,91.9,15.0,194.0,0.892,Scott Kingery singles on a line drive to left fielder Cristian Pache.
+2020-08-09,631131,16,2,0,2,4-Seam Fastball,95.2,strikeout,,,,,Scott Kingery strikes out swinging.
+2020-08-09,631131,41,5,2,2,Curveball,75.7,single,92.7,16.0,287.0,0.839,Scott Kingery singles on a line drive to left fielder Adam Duvall.

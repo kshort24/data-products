@@ -1,0 +1,15 @@
+rule,status,detail
+LIN-1,PASS,28 files pinned (K67 chain + cumulative_metric + K67 pins file)
+ANC-1,PASS,house max game_date 2026-10-01
+ENT-1,PASS,"id 664068; 4,480 career rows; 0 dup keys"
+ENT-2,PASS,terminal des starting 'Scott Kingery': 0.988 (rest are runner events)
+REG-1,PASS,regular season only; excluded {}
+SEA-1,PASS,"career seasons [2018, 2019, 2020, 2021]; epilogue rows 15"
+REC-1,PASS,AB/H/HR/2B exact vs CI-1 in all 4 seasons: True
+REC-1b,PASS,"PA gap vs CI-1 by season {2018: 1, 2019: 1, 2020: 0, 2021: 0}; IB-1: the house log holds 0 intent_walk rows 2018-25 (automatic IBB have no pitch), so OBP reads ≤ .002 low"
+AB-1,PASS,"appeared {2018: 147, 2019: 126, 2020: 36, 2021: 15} vs CI-1 {2018: 147, 2019: 126, 2020: 36, 2021: 15} (2022: 1 G, 0 PA, outside the log's career frame)"
+CU-1,PASS,"cumulative endpoints == house season_panel wOBA for 4 seasons (asserted in cumulative_frame, tol 1e-9)"
+OA-1,PASS,81 Phillies OF assists 2018-21; one row per PA x fielder; fielder credit by id on the named position
+GW-1,PASS,927 deciding PAs for 927 wins
+EP-1,PASS,"2026: 4 PA, 1 hit, all with the Phillies in the field: True (CI-1: 4 PA, 1 H)"
+ML-1,PASS,"55 moments, 51 distinct plays; clip slots unique"

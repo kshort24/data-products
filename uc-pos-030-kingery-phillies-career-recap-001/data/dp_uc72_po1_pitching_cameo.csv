@@ -1,0 +1,9 @@
+game_date,game_pk,at_bat_number,inning,player_name,batter,events,release_speed,pitch_name,des
+2018-08-16,531230,85,8,"Kingery, Scott",460283,single,,,Jerry Blevins singles on a line drive to center fielder Odubel Herrera.   Jose Reyes scores.    Kevin Plawecki to 3rd.
+2018-08-16,531230,86,8,"Kingery, Scott",642708,force_out,,,"Amed Rosario grounds into a force out, third baseman Maikel Franco to second baseman Cesar Hernandez.   Jerry Blevins out at 2nd.    Amed Rosario to 1st."
+2018-08-16,531230,90,9,"Kingery, Scott",457706,double,,,Austin Jackson doubles (13) on a line drive to left fielder Rhys Hoskins.
+2018-08-16,531230,91,9,"Kingery, Scott",527038,single,,,Wilmer Flores singles on a sharp ground ball to right fielder Nick Williams.   Austin Jackson scores.
+2018-08-16,531230,92,9,"Kingery, Scott",624424,field_out,,,"Michael Conforto grounds out, second baseman Cesar Hernandez to first baseman Justin Bour.   Wilmer Flores to 2nd."
+2018-08-16,531230,93,9,"Kingery, Scott",453943,field_out,,,Todd Frazier lines out to left fielder Rhys Hoskins.
+2018-08-16,531230,94,9,"Kingery, Scott",430832,double,,,Jose Bautista doubles (14) on a sharp line drive to left fielder Rhys Hoskins.   Wilmer Flores scores.
+2018-08-16,531230,95,9,"Kingery, Scott",408314,field_out,,,"Jose Reyes grounds out, third baseman Maikel Franco to first baseman Justin Bour."

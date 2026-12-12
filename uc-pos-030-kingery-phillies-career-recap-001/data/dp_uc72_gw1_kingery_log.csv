@@ -1,0 +1,9 @@
+game_date,game_year,game_pk,at_bat_number,inning,start_score,end_score,runs_for,runs_against,events,mechanism,risp,des
+2018-04-11,2018,529576,94,12,3,4,4,3,sac_fly,sac fly,True,Scott Kingery out on a sacrifice fly to right fielder Phillip Ervin.   Pedro Florimon scores.
+2018-07-31,2018,531021,31,4,1,2,3,1,sac_fly,sac fly,True,Scott Kingery out on a sacrifice fly to center fielder Jackie Bradley Jr.  Maikel Franco scores.
+2019-04-16,2019,567069,9,1,2,5,14,3,home_run,home run,True,Scott Kingery homers (1) on a fly ball to left field.   Bryce Harper scores.    J.T. Realmuto scores.
+2019-08-20,2019,565093,6,1,2,3,3,2,single,base hit,True,Scott Kingery singles on a ground ball to left fielder Andrew Benintendi.   Jean Segura scores.
+2019-09-01,2019,567130,64,8,2,5,5,2,double,base hit,True,Scott Kingery doubles (31) on a sharp line drive to center fielder Brandon Nimmo.   Bryce Harper scores.    Rhys Hoskins scores.    Cesar Hernandez scores.
+2019-09-02,2019,565288,9,2,0,2,7,1,home_run,home run,False,Scott Kingery homers (16) on a fly ball to center field.   Cesar Hernandez scores.
+2019-09-08,2019,566056,65,7,7,9,10,7,home_run,home run,True,Scott Kingery homers (18) on a fly ball to left field.   Jean Segura scores.
+2020-08-28,2020,631125,89,11,4,7,7,4,home_run,home run,True,Scott Kingery homers (1) on a line drive to left field.   J.T. Realmuto scores.    Didi Gregorius scores.
